@@ -1,0 +1,1012 @@
+{
+  "courses": [
+    {
+      "id": "theory",
+      "title": "Music Theory Basics",
+      "order": 1,
+      "desc": "The language of music: half steps, whole steps, and major and minor scales.",
+      "lessons": [
+        {
+          "id": "what",
+          "type": "text",
+          "title": "What is music theory?",
+          "url": "",
+          "body": "## The language of music\n\nMusic theory is the language of music and how it is built. You can play a piece without it, but knowing theory helps you understand why music sounds the way it does, learn pieces faster, and become a better player.\n\nIn this course you will learn about intervals (the distance between notes) and about major and minor keys.\n\n## Think about it\n\nWhen you hear a song, how can you tell whether it sounds happy or sad? Keep that question in mind. By the end of this course you will know one big reason."
+        },
+        {
+          "id": "steps",
+          "type": "text",
+          "title": "Half steps and whole steps",
+          "url": "",
+          "body": "## Intervals\n\nAn interval is the distance between two notes. The smallest interval in traditional Western music is the half step.\n\n- Half step: the distance from one note to the very next closest note, higher or lower. On a piano, it is one key to the key right next to it, black or white.\n- Whole step: two half steps, so you skip over the note in between.\n\n## Examples\n\n- E to F is a half step (no black key between them)\n- B to C is a half step\n- C to D is a whole step (C♯ sits in between)\n- G to A is a whole step\n\n## Sharps and flats\n\nA sharp (♯) raises a note by a half step. A flat (♭) lowers it by a half step. So A to B♭ is a half step, and E♭ to F is a whole step.\n\nRemember that some notes share a sound. B♯ sounds the same as C, and E♯ sounds the same as F."
+        },
+        {
+          "id": "stepquiz",
+          "type": "quiz",
+          "title": "Whole or half step?",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "A whole step is made of...",
+              "o": [
+                "One half step",
+                "Two half steps",
+                "Three half steps"
+              ],
+              "a": 1
+            },
+            {
+              "q": "G to A is a...",
+              "o": [
+                "Whole step",
+                "Half step"
+              ],
+              "a": 0
+            },
+            {
+              "q": "E♭ to F is a...",
+              "o": [
+                "Whole step",
+                "Half step"
+              ],
+              "a": 0
+            },
+            {
+              "q": "B to C is a...",
+              "o": [
+                "Whole step",
+                "Half step"
+              ],
+              "a": 1
+            },
+            {
+              "q": "E♭ to D is a...",
+              "o": [
+                "Whole step",
+                "Half step"
+              ],
+              "a": 1
+            },
+            {
+              "q": "G♭ to F is a...",
+              "o": [
+                "Whole step",
+                "Half step"
+              ],
+              "a": 1
+            },
+            {
+              "q": "A to B♭ is a...",
+              "o": [
+                "Whole step",
+                "Half step"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Tiebreaker: B♯ to C♯ is a... (hint: B♯ sounds the same as C)",
+              "o": [
+                "Whole step",
+                "Half step"
+              ],
+              "a": 1
+            }
+          ]
+        },
+        {
+          "id": "keys",
+          "type": "text",
+          "title": "Major and minor scales",
+          "url": "",
+          "body": "## Scales are patterns\n\nA scale is a set of notes arranged by step. What makes a scale major or minor is the pattern of whole steps (W) and half steps (H) between its notes.\n\n## Major scales\n\nMajor keys often sound happy and uplifting. A major scale follows this pattern:\n\nW, W, H, W, W, W, H\n\nTry it starting on C: C D E F G A B C. That is all white keys on a piano.\n\n## Natural minor scales\n\nMinor keys often sound sad, serious or spooky. A natural minor scale follows this pattern:\n\nW, H, W, W, H, W, W\n\nTry it starting on A: A B C D E F G A. Also all white keys!\n\n## Not always!\n\nNot all major music is happy and not all minor music is sad. Fast, exciting pieces can be in minor keys, and slow, gentle pieces can be in major keys. The scale gives the color, but tempo, rhythm, dynamics and the performer shape the feeling."
+        },
+        {
+          "id": "keyquiz",
+          "type": "quiz",
+          "title": "Major or minor?",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "Which pattern is a major scale?",
+              "o": [
+                "W W H W W W H",
+                "W H W W H W W",
+                "H H W W W H H"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which pattern is a natural minor scale?",
+              "o": [
+                "W W H W W W H",
+                "W H W W H W W",
+                "W W W H W W H"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Major keys often sound...",
+              "o": [
+                "Happy and uplifting",
+                "Sad and spooky"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Minor keys often sound...",
+              "o": [
+                "Bright and playful",
+                "Sad, serious or spooky"
+              ],
+              "a": 1
+            },
+            {
+              "q": "A piece in a minor key can never sound exciting.",
+              "o": [
+                "True",
+                "False"
+              ],
+              "a": 1
+            },
+            {
+              "q": "The notes C D E F G A B C make which scale?",
+              "o": [
+                "C major",
+                "A minor",
+                "C minor"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The notes A B C D E F G A make which kind of scale?",
+              "o": [
+                "Major",
+                "Natural minor"
+              ],
+              "a": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compose",
+      "title": "Composition",
+      "order": 2,
+      "desc": "How composers put music together: neighbor tones, chords and cadences.",
+      "lessons": [
+        {
+          "id": "intro",
+          "type": "text",
+          "title": "What is composition?",
+          "url": "",
+          "body": "## The art of writing music\n\nComposition is the art of writing music. If music theory is the toolbox, composition is using those tools to build something new.\n\n## Four words to know\n\n- Diatonic: notes or chords that belong to a specific key\n- Chromatic: notes or chords that do not belong to the key (the opposite of diatonic)\n- Consonance: notes that sound stable and harmonious together\n- Dissonance: the tension or clash you hear when some notes sound together (the opposite of consonance)\n\nDissonance is not bad! Composers use it on purpose to build tension, then release it so the music feels like it relaxes."
+        },
+        {
+          "id": "neighbors",
+          "type": "text",
+          "title": "Neighbor tones",
+          "url": "",
+          "body": "## Stepping away and coming back\n\nA neighbor tone is a note that steps away from a note in the harmony and then steps right back. It creates a brief moment of dissonance that resolves.\n\n- Upper neighbor: step up one note, then return to the original\n- Lower neighbor: step down one note, then return to the original\n\n## Try it\n\nPlay or sing C, D, C. That is an upper neighbor. Now try C, B, C. That is a lower neighbor. Hear how the middle note leans back toward home? That little bit of tension is what makes it interesting.\n\n## Smooth melodies\n\nGood melodies often move by step instead of jumping around. Listen for this in tunes you already know."
+        },
+        {
+          "id": "chords",
+          "type": "text",
+          "title": "Chords and cadences",
+          "url": "",
+          "body": "## Building chords\n\nYou can build a chord starting on any note of a scale. The most common chords are triads: a starting note plus every other note above it (for example C, E, G).\n\nChords are named with Roman numerals that show where they sit in the scale. I is built on the first note, IV on the fourth, V on the fifth. Capital letters are major chords and lowercase letters are minor chords, like vi.\n\n## Cadences\n\nA cadence is how a musical phrase ends, like punctuation in a sentence.\n\n- Authentic cadence (V to I): feels like a full stop. It is called perfect when both chords are in root position and the melody ends on the home note, and imperfect otherwise.\n- Plagal cadence (IV to I): the gentle “Amen” sound at the end of a hymn\n- Half cadence (ending on V): feels like a comma or a question, waiting for more\n- Deceptive cadence (V to vi): you expect I but get a surprise\n\n## Listen for it\n\nPick a song you love and listen to the end of each phrase. Does it feel finished, like a question, or like a surprise?"
+        },
+        {
+          "id": "minuet",
+          "type": "text",
+          "title": "Example: Minuet in G",
+          "url": "",
+          "body": "## A closer look\n\nThe Minuet in G major is a famous beginner piece that is usually credited to J.S. Bach, though historians now think it was written by another composer from his time, Christian Petzold.\n\nIt stays in one key and uses simple chords, so it shows clearly how a composer plays with home, tension and return:\n\n- Home: G major (I)\n- Tension: D major (V)\n- A gentler color: A minor (ii)\n- Back home: D (V) to G (I), a perfect authentic cadence\n\n## Listen and notice\n\n- Does the melody move mostly by step or by jump?\n- Where do the phrases end?\n- Which cadence do you hear at the end of each phrase?"
+        },
+        {
+          "id": "compquiz",
+          "type": "quiz",
+          "title": "Composition check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "Which cadence goes V to I?",
+              "o": [
+                "Authentic",
+                "Plagal",
+                "Deceptive"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which cadence goes IV to I?",
+              "o": [
+                "Half",
+                "Plagal",
+                "Authentic"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Which cadence ends on V and feels unfinished?",
+              "o": [
+                "Half cadence",
+                "Plagal cadence"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A deceptive cadence goes from V to...",
+              "o": [
+                "I",
+                "vi",
+                "IV"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Notes that are NOT in the key are called...",
+              "o": [
+                "Diatonic",
+                "Chromatic"
+              ],
+              "a": 1
+            },
+            {
+              "q": "The tension or clash when notes sound together is called...",
+              "o": [
+                "Consonance",
+                "Dissonance"
+              ],
+              "a": 1
+            },
+            {
+              "q": "An upper neighbor tone steps up and then...",
+              "o": [
+                "Keeps climbing",
+                "Returns to the original note",
+                "Jumps down an octave"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Good melodies often move mostly by...",
+              "o": [
+                "Step",
+                "Huge leaps only"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "yourturn",
+          "type": "text",
+          "title": "Your turn: write a melody",
+          "url": "",
+          "body": "## Make something\n\nSing or play a short melody of your own. It can be happy, sad, or anything in between. You do not need to write it down.\n\n## A few tips\n\n- Start and end on your home note (the first note of your scale)\n- Move mostly by step, with a jump here and there for surprise\n- Try an upper or lower neighbor tone somewhere\n- End with a cadence. Does your ending feel finished, or like a question?\n\n## Share it\n\nPlay your melody for a friend, a teacher or your family. Ask them what emotion they heard."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Composers and Music History",
+      "order": 3,
+      "desc": "A journey through the eras of classical music and the people who shaped them.",
+      "lessons": [
+        {
+          "id": "timeline",
+          "type": "text",
+          "title": "Music through time",
+          "url": "",
+          "body": "## Eight big periods\n\nWestern classical music is often divided into periods: Ancient, Medieval, Renaissance, Baroque, Classical, Romantic, Impressionist and Contemporary.\n\nEach period has its own sound, instruments and ideas, but they overlap and influence each other. Composers did not wake up one day and decide to switch eras!\n\n## Approximate dates\n\n- Baroque: 1600 to 1750\n- Classical: about 1750 to 1820\n- Romantic: about 1820 to 1900\n- Impressionist: about 1890 to 1920\n- Contemporary: the 20th century up to today\n\n## Fun fact\n\nAt the 1913 premiere of Stravinsky’s The Rite of Spring in Paris, the audience reacted so loudly that the evening is remembered as a riot. New music can be shocking!"
+        },
+        {
+          "id": "baroque",
+          "type": "text",
+          "title": "The Baroque era: Bach and Handel",
+          "url": "",
+          "body": "## Baroque music (1600 to 1750)\n\nBaroque music was intricate and ornate, like a fancy decorated palace. Composers wrote for harpsichords, organs and small orchestras, and music was often performed in royal courts and churches.\n\n## Johann Sebastian Bach (1685 to 1750)\n\nBach was a German composer and organist who wrote over 1,000 works, including cantatas, orchestral suites and the Brandenburg Concertos. He worked as a church musician for much of his life.\n\nHe was a master of counterpoint, where several melodies play at the same time and fit together. In a fugue, one voice starts a tune and the others enter one after another, copying it. His Toccata and Fugue in D Minor is one of the most recognized pieces in all of classical music.\n\nAlso try: the Cello Suites and the solo violin sonatas and partitas.\n\n## George Frideric Handel (1685 to 1759)\n\nHandel was a German-British composer who became famous in England writing operas, oratorios and orchestral works for the royal court. His Messiah includes the “Hallelujah” chorus, and his Water Music was written for a royal boat party on the River Thames."
+        },
+        {
+          "id": "classical",
+          "type": "text",
+          "title": "Mozart and Beethoven",
+          "url": "",
+          "body": "## Classical music (about 1750 to 1820)\n\nClassical music values elegance, balance and clarity. Joseph Haydn, known as the “Father of the Symphony,” helped shape the form that Mozart and Beethoven built on.\n\n## Wolfgang Amadeus Mozart\n\nMozart began composing at age 5 and toured Europe as a child performer. He wrote over 600 works before his life was tragically cut short by illness. His music has elegant melodies, balance and clarity, and he wrote operas, symphonies and concertos. Listen to Symphony No. 40, The Magic Flute and his violin concertos. He often wrote music very quickly!\n\n## Ludwig van Beethoven\n\nBeethoven broke and changed the rules of music. He expanded the symphony, made music more emotionally intense, and bridged the Classical and Romantic periods. He gradually lost his hearing and became deaf, and still composed Symphony No. 5, Symphony No. 9 and the Moonlight Sonata.\n\nHe is often quoted as saying that music should strike fire from the human soul."
+        },
+        {
+          "id": "romantic",
+          "type": "text",
+          "title": "Tchaikovsky and Rachmaninoff",
+          "url": "",
+          "body": "## Romantic music (about 1820 to 1900)\n\nRomantic composers put big emotions, personal expression and rich orchestral color at the center of their music.\n\n## Pyotr Ilyich Tchaikovsky\n\nTchaikovsky’s music has memorable melodies, strong emotions and colorful orchestration. His famous works include Swan Lake, The Nutcracker, his Violin Concerto and Symphony No. 5. Many people love his music because it feels cinematic and emotional.\n\n## Sergei Rachmaninoff\n\nRachmaninoff is known for rich harmonies, virtuosic piano writing and sweeping melodies. Listen to his Piano Concerto No. 2, Rhapsody on a Theme of Paganini and Symphonic Dances. He is sometimes called one of the last Romantics, because he kept writing in the Romantic style into the 20th century.\n\nInteresting fact: after the failure of his First Symphony he suffered from severe writer’s block, and it took him years to compose again."
+        },
+        {
+          "id": "modern",
+          "type": "text",
+          "title": "Debussy, Prokofiev and John Williams",
+          "url": "",
+          "body": "## Impressionism (1890 to 1920)\n\nImpressionist music is like a painting made of sound. Instead of telling a clear story, the music floats and shimmers, and you imagine oceans, moonlight or misty gardens.\n\nClaude Debussy (1862 to 1918) was a French composer who loved nature and used music to describe water, wind and light. His most famous piece, Clair de Lune, paints a picture of moonlight. Listen for rippling notes and soft sounds.\n\n## The Contemporary era\n\nContemporary music is being written right now! Composers use exciting new sounds, bold rhythms and even electronic instruments. It can be dramatic, playful or surprising. There are no limits.\n\nSergei Prokofiev (1891 to 1953) was a bold Russian composer who started piano at age 5. In his Peter and the Wolf, each character has its own instrument: a flute for the bird, a French horn for the wolf, and more.\n\n## Music for movies\n\nJohn Williams wrote the music for Star Wars, Harry Potter, Jurassic Park and Indiana Jones. He uses leitmotifs (short musical ideas tied to a character or idea), large orchestras and memorable themes."
+        },
+        {
+          "id": "eraquiz",
+          "type": "quiz",
+          "title": "Era and composer quiz",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "Which era is often described as “a painting made of sound”?",
+              "o": [
+                "Baroque",
+                "Impressionist",
+                "Classical"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Toccata and Fugue in D Minor is by...",
+              "o": [
+                "Bach",
+                "Debussy",
+                "Prokofiev"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Who wrote Water Music for a royal boat party?",
+              "o": [
+                "Handel",
+                "Beethoven",
+                "Mozart"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Clair de Lune was written by...",
+              "o": [
+                "Mozart",
+                "Debussy",
+                "Tchaikovsky"
+              ],
+              "a": 1
+            },
+            {
+              "q": "In Peter and the Wolf, which instrument plays the wolf?",
+              "o": [
+                "Flute",
+                "French horn",
+                "Violin"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Who is known as the “Father of the Symphony”?",
+              "o": [
+                "Haydn",
+                "Rachmaninoff",
+                "Handel"
+              ],
+              "a": 0
+            },
+            {
+              "q": "What major challenge did Beethoven face?",
+              "o": [
+                "He lost his hearing",
+                "He lost his sight",
+                "He could not read music"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Swan Lake and The Nutcracker were written by...",
+              "o": [
+                "Tchaikovsky",
+                "Bach",
+                "Mozart"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A leitmotif is...",
+              "o": [
+                "A very loud ending",
+                "A short musical idea tied to a character or idea",
+                "A type of instrument"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Rachmaninoff suffered writer’s block after which piece failed?",
+              "o": [
+                "His First Symphony",
+                "Piano Concerto No. 2"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "nationalism",
+          "type": "text",
+          "title": "Folk music and Dvořák",
+          "url": "",
+          "body": "## Nationalism in music\n\nMany composers have used the folk melodies and traditions of their homelands in their music. This is called musical nationalism, and it celebrates a people’s identity and culture.\n\n## Antonín Dvořák\n\nDvořák was a Czech composer who used folk melodies in his music to celebrate Czech culture. In the 1890s he lived and taught in America, and he greatly influenced American music.\n\nWhile in America he wrote his New World Symphony, inspired by spirituals, folk songs and American landscapes. Listen to the famous slow movement and the energetic fourth movement.\n\n## Think about it\n\nDvořák heard music in a new country and made it part of his own style. What sounds from your community or family could end up in a piece of music?"
+        },
+        {
+          "id": "voices",
+          "type": "text",
+          "title": "Voices you may not have heard",
+          "url": "",
+          "body": "## Looking at the fuller picture\n\nMany amazing composers were left out of history books for a long time. Meet five of them.\n\n## Florence Price\n\nFlorence Price grew up in Arkansas and later moved to Chicago to study music. In 1933 she became the first African American woman to have a symphony performed by a major U.S. orchestra. She combined classical forms with spirituals and African American folk songs. Try her Symphony No. 1 and her violin concertos.\n\n## Samuel Coleridge-Taylor\n\nBorn in England in 1875 to an English mother and a father from Sierra Leone, he was nicknamed the “African Mahler” for his powerful, dramatic music. His most famous work, Hiawatha’s Wedding Feast, was incredibly popular in his lifetime.\n\n## Fanny Mendelssohn\n\nFanny was the sister of Felix Mendelssohn and just as talented. She wrote over 450 pieces, but many were not published in her lifetime because of strict rules about women composers. She hosted famous Sunday concerts in her home featuring her own music.\n\n## Clara Schumann\n\nOne of the most celebrated pianists of the 1800s, Clara performed all over Europe. She composed, toured and raised eight children, all while building a career of her own beside her husband, the composer Robert Schumann.\n\n## Daniel Bernard Roumain (DBR)\n\nDBR is a Haitian-American composer, violinist, educator and activist. He blends classical music with hip-hop, rock, jazz and other styles, and his music explores identity, social justice and community. He has worked with major orchestras and is passionate about working with students."
+        },
+        {
+          "id": "voicesquiz",
+          "type": "quiz",
+          "title": "Who am I?",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "Who was the first African American woman to have a symphony performed by a major U.S. orchestra?",
+              "o": [
+                "Florence Price",
+                "Clara Schumann",
+                "Fanny Mendelssohn"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Hiawatha’s Wedding Feast was written by...",
+              "o": [
+                "Dvořák",
+                "Samuel Coleridge-Taylor",
+                "Daniel Roumain"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Fanny Mendelssohn held famous concerts...",
+              "o": [
+                "In a giant opera house",
+                "At her home on Sundays",
+                "Only in Paris"
+              ],
+              "a": 1
+            },
+            {
+              "q": "How many children did Clara Schumann raise while performing?",
+              "o": [
+                "Two",
+                "Eight",
+                "Fifteen"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Daniel Bernard Roumain blends classical music with...",
+              "o": [
+                "Hip-hop, rock and jazz",
+                "Only folk music"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Dvořák’s New World Symphony was inspired by...",
+              "o": [
+                "Spirituals, folk songs and American landscapes",
+                "Ancient Greek music"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Fanny Mendelssohn wrote over 450 pieces.",
+              "o": [
+                "True",
+                "False"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "composer",
+          "type": "text",
+          "title": "If you were a composer",
+          "url": "",
+          "body": "## Questions to ask yourself\n\n- What would your music sound like?\n- Which instruments would you write for?\n- What emotions would you express?\n- What experiences would inspire you?\n\n## Keep exploring\n\nWant to hear more? Look up Ravel, Shostakovich, Vivaldi, Elgar, Chopin, Haydn, Robert Schumann and Felix Mendelssohn. Pick one, listen to a piece, and notice which era it belongs to."
+        }
+      ]
+    },
+    {
+      "id": "ensemble",
+      "title": "Playing in an Ensemble",
+      "order": 4,
+      "desc": "Listening, balance and teamwork, plus an introduction to conducting.",
+      "lessons": [
+        {
+          "id": "together",
+          "type": "text",
+          "title": "What makes a great ensemble?",
+          "url": "",
+          "body": "## Brainstorm\n\nWhat makes a great ensemble? Musicians often say: listening, teamwork, rhythm, leadership and practice. An ensemble succeeds when the musicians listen to each other.\n\n## Solo playing\n\n- Focus on yourself\n- Personal interpretation\n- Flexible tempo\n- Your own sound\n\n## Ensemble playing\n\n- Focus on everyone\n- Shared interpretation\n- Consistent tempo\n- Balanced sound\n\n## Think about it\n\nWhat changes when you play with other people?"
+        },
+        {
+          "id": "skills",
+          "type": "text",
+          "title": "Four ensemble skills",
+          "url": "",
+          "body": "## The best ensemble players are often the best listeners\n\n- Listening: hear the musicians around you\n- Watching: follow the conductor and section leaders\n- Counting: keep a steady rhythm, especially during rests\n- Balance: know when to lead and when to support\n\n## Try it\n\nNext time you rehearse, pick one skill and focus only on that for five minutes. Which one is hardest for you?"
+        },
+        {
+          "id": "melody",
+          "type": "text",
+          "title": "Melody or accompaniment?",
+          "url": "",
+          "body": "## Two jobs in the music\n\nThe melody is the main tune, the part you would hum or sing. The accompaniment supports the melody with chords, bass lines and rhythm.\n\n## Clues for finding the melody\n\n- It is often the highest or most singable line\n- It usually has the most memorable shape\n- Accompaniment often repeats patterns or holds long notes\n\nIt can be hard to tell without context, so use your ears and look for clues.\n\n## Melody can move\n\nIn a string quartet (first violin, second violin, viola and cello), the melody often passes from one player to another. Sometimes it is not clear who has it, or it changes quickly. When that happens, just listen closely and observe.\n\n## Try it\n\nPlay a recording of a string quartet and write down who you think has the melody each time it changes. Compare with a friend."
+        },
+        {
+          "id": "ensquiz",
+          "type": "quiz",
+          "title": "Ensemble check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "An ensemble succeeds mostly when musicians...",
+              "o": [
+                "Play as loud as possible",
+                "Listen to each other",
+                "Never look at the conductor"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Which is true of ensemble playing?",
+              "o": [
+                "Everyone plays at their own tempo",
+                "The focus is on balanced sound",
+                "Only the soloist matters"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Which is NOT one of the four ensemble skills?",
+              "o": [
+                "Listening",
+                "Counting",
+                "Playing louder than everyone",
+                "Balance"
+              ],
+              "a": 2
+            },
+            {
+              "q": "The melody is...",
+              "o": [
+                "The main tune",
+                "A steady supporting rhythm"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The accompaniment usually...",
+              "o": [
+                "Supports the melody",
+                "Is always the loudest part"
+              ],
+              "a": 0
+            },
+            {
+              "q": "In a string quartet, the melody...",
+              "o": [
+                "Always stays in the first violin",
+                "Can move between players"
+              ],
+              "a": 1
+            }
+          ]
+        },
+        {
+          "id": "conduct1",
+          "type": "text",
+          "title": "What does a conductor do?",
+          "url": "",
+          "body": "## The visual leader\n\nA conductor is the visual leader of an ensemble. Conductors help musicians stay together, understand the tempo, shape the dynamics and enter at the right time.\n\nThink about what would happen if a big group played without one!\n\n## Two hands, two jobs\n\nConductors use the right hand for the beat and tempo, and the left hand for expression (dynamics and phrasing).\n\nRight hand = time. Left hand = music.\n\n## The baton\n\nMany conductors hold a baton, a thin stick that makes the beat easier to see. Many choir and chamber conductors choose not to use one.\n\n## A little history\n\nEarly ensembles were often led by a violinist, a keyboard player or the composer. In the Romantic era orchestras became much larger, and important conductors began to emerge. Today conductors are both musical leaders and interpreters of the music."
+        },
+        {
+          "id": "conduct2",
+          "type": "text",
+          "title": "Beat patterns",
+          "url": "",
+          "body": "## The basic patterns\n\n- 4/4: down, left, right, up\n- 2/4: down, up\n- 3/4: down, right (out), up\n\n## Try it\n\nStart with a slow tempo and conduct 4/4 along with a recording. Make your motions clear. Then experiment on your own with the 2/4 and 3/4 patterns.\n\n## The preparation beat\n\nThe prep beat is extremely important! It tells musicians when to breathe, when to begin, what tempo to use and what character to play. A good prep beat answers three questions:\n\n- When?\n- How fast?\n- What style?\n\n## The invisible box\n\nConducting happens inside an invisible box. Keep your patterns consistent and easy to read, and make gestures that are not too large or too small. Clear beats are more important than fancy movements."
+        },
+        {
+          "id": "conduct3",
+          "type": "text",
+          "title": "Expression, cues and cutoffs",
+          "url": "",
+          "body": "## Speed\n\nConductors control the tempo. Some words for speed are:\n\n- Largo: very slow\n- Andante: a walking pace\n- Moderato: moderate speed\n- Presto: very fast\n\nThey can also ask for accelerando (getting faster), ritardando (getting slower) and rubato (flexible, stretching the time).\n\n## Volume\n\nThe left hand controls volume. Large gestures mean loud, and small gestures mean soft.\n\n## Cues and cutoffs\n\nA cue tells musicians when to enter. Good cues have eye contact, preparation and clear gestures. They matter most after long rests, at difficult entrances and for soloists.\n\nStopping together is just as important as starting together. A good cutoff is visible, precise and matches the style of the music.\n\n## Interpretation\n\nA conductor decides tempo, dynamics, balance, character and phrasing, so two conductors can lead the same piece in completely different ways."
+        },
+        {
+          "id": "conductquiz",
+          "type": "quiz",
+          "title": "Conducting check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "The right hand mainly shows...",
+              "o": [
+                "Time and tempo",
+                "Expression and volume"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The left hand mainly shows...",
+              "o": [
+                "Time and tempo",
+                "Expression and dynamics"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Which pattern is for 2/4?",
+              "o": [
+                "Down, up",
+                "Down, left, right, up",
+                "Down, right, up"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which pattern is for 4/4?",
+              "o": [
+                "Down, up",
+                "Down, left, right, up",
+                "Down, right, up"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Which tells musicians when to breathe, how fast to go and what style to play?",
+              "o": [
+                "The cutoff",
+                "The preparation beat",
+                "The baton"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Presto means...",
+              "o": [
+                "Very fast",
+                "Very slow",
+                "Walking pace"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A cue tells musicians...",
+              "o": [
+                "When to enter",
+                "When to take a break"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Two conductors can lead the same piece differently.",
+              "o": [
+                "True",
+                "False"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which gets slower gradually?",
+              "o": [
+                "Accelerando",
+                "Ritardando"
+              ],
+              "a": 1
+            }
+          ]
+        },
+        {
+          "id": "tryit",
+          "type": "text",
+          "title": "Conduct along",
+          "url": "",
+          "body": "## Pick a piece and conduct\n\nPractice what you have learned by conducting along with recordings of these pieces. Think about the tempo, the character and where the loud and soft parts are.\n\n- Bruch: Violin Concerto No. 1\n- Rachmaninoff: Piano Concerto No. 2\n- Dvořák: New World Symphony, fourth movement\n- Tchaikovsky: Symphony No. 5, finale\n- Sibelius: Violin Concerto\n\n## Questions\n\n- Where would you give a clear prep beat?\n- Where would you cue a soloist or section?\n- How would you show a sudden change from loud to soft?"
+        }
+      ]
+    },
+    {
+      "id": "perform",
+      "title": "Musicality and Performing",
+      "order": 5,
+      "desc": "Playing with feeling, handling nerves and getting ready to perform for others.",
+      "lessons": [
+        {
+          "id": "musical",
+          "type": "text",
+          "title": "Right notes vs. a great performance",
+          "url": "",
+          "body": "## What is the difference?\n\nWhat is the difference between playing the right notes and giving a great performance?\n\nImagine a piece played by a computer, with every note perfectly even and every beat exactly the same length. Now imagine a real musician playing the same piece. The notes are the same, but something changes.\n\n## What a human adds\n\n- Tempo: small slowing and speeding up that shapes the phrase\n- Dynamics: getting louder and softer\n- Character: a sound that matches the emotion of the music\n- A story: a reason for every phrase\n\n## Listen and compare\n\nFind a recording of a piece you love and a computer (MIDI) version of the same piece. Ask yourself:\n\n- Does it sound expressive? Does it sound human?\n- Did the tempo stay perfectly steady?\n- Where did the musicians get louder or softer?\n- Which version tells a stronger story?"
+        },
+        {
+          "id": "emotion",
+          "type": "text",
+          "title": "Guess the emotion",
+          "url": "",
+          "body": "## Make the music say something\n\nChoose a short passage you can play. Play it three times, each time with a different emotion in mind, for example joyful, mysterious and calm.\n\n## What can you change?\n\n- Speed (a little faster or slower)\n- Volume (louder or softer, and how fast it changes)\n- Touch and bow or breath (short and light, or long and smooth)\n\n## Challenge\n\nAsk a friend or family member to guess which emotion you chose. If they cannot tell, try exaggerating the differences!"
+        },
+        {
+          "id": "musquiz",
+          "type": "quiz",
+          "title": "Musicality check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "A computer playing exactly as written usually sounds...",
+              "o": [
+                "Mechanical",
+                "Very human"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which can make a performance more expressive?",
+              "o": [
+                "Changing dynamics and shaping the tempo",
+                "Playing every note identically"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Playing the right notes is the same as giving a great performance.",
+              "o": [
+                "True",
+                "False"
+              ],
+              "a": 1
+            },
+            {
+              "q": "To show a calm mood, you might play...",
+              "o": [
+                "Smooth and soft",
+                "Short and loud"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Dynamics means...",
+              "o": [
+                "How loud or soft",
+                "How fast or slow"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "nerves",
+          "type": "text",
+          "title": "Performance nerves",
+          "url": "",
+          "body": "## The hardest part\n\nWhat is the hardest part of performing? Many musicians say it is one of these two things.\n\n## 1. Containing nervousness\n\nIt is hard not to let nerves change your playing. Examples: memory slips, sweaty hands, rushing, missed notes.\n\n## 2. Fear of being judged\n\nIt is natural to worry about not playing to your full potential. Examples: low confidence before you start, posture and dynamics changing, playing worse than normal.\n\n## The facts\n\n- Nobody is judging you. Your classmates will be supportive and proud of you, and teachers love to see your growth even when it is not perfect.\n- Your mistakes are not as bad as you think. When you perform you are hyper-aware of everything, so what feels like a massive mistake probably went unnoticed by the audience.\n\n## Ask yourself\n\nWould you judge your peers? What do you think about while you perform?"
+        },
+        {
+          "id": "prep",
+          "type": "text",
+          "title": "How to prepare",
+          "url": "",
+          "body": "## Performing does not magically get easier\n\nThe best way to feel ready is to prepare well.\n\n- Slow down fast or hard passages\n- Zoom in on the spots you struggle with and practice them on their own\n- Perform for family, friends or even stuffed animals\n- Do not cram your practice at the last minute\n\n## Right before you play\n\n- Breathe and let your heart rate come down\n- Take a few seconds to set up your instrument properly\n- Make sure you are 100% ready before you start\n\n## A checklist\n\n- Do I know the hardest spots?\n- Have I played the whole piece from start to finish at least a few times?\n- Have I tried performing it for someone?"
+        },
+        {
+          "id": "stage",
+          "type": "text",
+          "title": "Stage presence",
+          "url": "",
+          "body": "## How you look matters too\n\nStage presence is how you carry yourself before, during and after you play.\n\n## Posture\n\nMake sure your posture is good. Even if you are performing online and turning your camera on is optional, your posture still affects your sound and your confidence.\n\n## Confidence\n\nIn person, it is easy to tell how someone feels as they walk on stage. If you walk up confidently with good posture, people assume you are well prepared and get a better first impression.\n\n## Try it\n\nPractice your entrance: walk in, set up, take a breath, then begin. Do it three times in a row. It will feel more natural each time."
+        },
+        {
+          "id": "perfquiz",
+          "type": "quiz",
+          "title": "Performance check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "Right before a performance you should...",
+              "o": [
+                "Cram practice",
+                "Breathe and bring your heart rate down"
+              ],
+              "a": 1
+            },
+            {
+              "q": "A mistake that feels huge to you is often...",
+              "o": [
+                "Unnoticed by the audience",
+                "Obvious to everyone"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Good ways to prepare include...",
+              "o": [
+                "Slowing down hard passages",
+                "Skipping the difficult parts",
+                "Never practicing in front of anyone"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Posture affects...",
+              "o": [
+                "Only how you look",
+                "Your sound and your confidence"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Performing in front of family or stuffed animals can help you prepare.",
+              "o": [
+                "True",
+                "False"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "share",
+          "type": "text",
+          "title": "Play for each other",
+          "url": "",
+          "body": "## Take turns\n\nPlaying for others is the best practice for performing. In a group, take turns to unmute (or step forward) and play a piece. It can be anything, even scales.\n\nAfter each person plays, peers give feedback and then the teacher gives feedback.\n\n## Giving good feedback\n\n- Start with one specific thing you liked\n- Offer one thing to try next time\n- Be kind and be honest\n\n## Receiving feedback\n\n- Say thank you\n- Write down one thing to work on\n- Remember that every musician is still learning"
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Music and Culture",
+      "order": 6,
+      "desc": "How music reflects the people, traditions and cultures that create it.",
+      "lessons": [
+        {
+          "id": "whyculture",
+          "type": "text",
+          "title": "Music and culture",
+          "url": "",
+          "body": "## Essential question\n\nHow does music reflect the people, traditions and cultures that create it?\n\n## Think about it\n\nIf someone listened to your favorite music, what could they learn about your life or community? Music can tell us about language, traditions, emotions, values and history.\n\n## What is culture?\n\nCulture includes traditions, language, religion, food, celebrations, values, art and music.\n\nMusic reflects important events, daily life, religious beliefs and historical experiences. Can two cultures make music for different reasons?"
+        },
+        {
+          "id": "worldone",
+          "type": "text",
+          "title": "African drumming and Indian classical music",
+          "url": "",
+          "body": "## African drumming traditions\n\nMany African musical traditions emphasize rhythm, call and response, improvisation and community participation. Common instruments include the djembe and the talking drum.\n\nWhen you listen, ask: How is rhythm used differently here? Does everyone have the same role?\n\n## Indian classical music\n\nIndian classical music often uses:\n\n- Ragas: melodic frameworks\n- Talas: rhythmic cycles\n- Improvisation\n\nCommon instruments are the sitar and the tabla.\n\nWhen you listen to a sitar performance, ask: How is this different from Western classical music?"
+        },
+        {
+          "id": "worldtwo",
+          "type": "text",
+          "title": "Latin American and East Asian music",
+          "url": "",
+          "body": "## Latin American music\n\nMusic from Latin America often combines European influences, Indigenous traditions and African rhythms. Examples you may know include salsa, mariachi and tango.\n\nWhen you listen, ask: Which instruments stand out? What makes the rhythm feel different?\n\n## East Asian music\n\nExamples include traditional Chinese, Japanese and Korean music. Common traditional instruments are the erhu, the guzheng and the koto. These pieces often emphasize tone color, nature and reflection.\n\nWhen you listen, ask: What images or feelings does the sound bring to mind?"
+        },
+        {
+          "id": "folkjazz",
+          "type": "text",
+          "title": "Folk music and jazz",
+          "url": "",
+          "body": "## Folk music\n\nFolk music is passed down through generations, so it reflects local traditions and tells stories. You may have heard American, Irish or Appalachian folk music before.\n\nWhy do you think people preserve folk music?\n\n## Jazz\n\nJazz began in the early 1900s in New Orleans. It combines influences from African American musical traditions, blues, ragtime, spirituals and European musical styles.\n\nDefining characteristics:\n\n- Improvisation\n- Swing rhythm\n- Syncopation (accenting the off-beats)\n- Individual expression\n\nMusicians you may recognize: Louis Armstrong, Duke Ellington and Ella Fitzgerald."
+        },
+        {
+          "id": "identity",
+          "type": "text",
+          "title": "Music and identity",
+          "url": "",
+          "body": "## Music brings people together\n\nMusic can represent countries, communities, religions and generations. Think about how music helps people feel connected.\n\nYou can hear it in national anthems, protest songs, spirituals and cultural celebrations.\n\n## Inspiration\n\nDvořák, Bartók and Price all blended folk influences and traditions from their own cultures (or other cultures) into classical music. Try to listen for those influences in their music.\n\n## Today\n\nToday, artists collaborate across cultures to make music. K-pop, Latin pop and film music are a few examples. Technology allows music to spread worldwide, so think about how streaming has changed the way we hear music."
+        },
+        {
+          "id": "culquiz",
+          "type": "quiz",
+          "title": "Culture check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "Which tradition emphasizes call and response and community participation?",
+              "o": [
+                "African drumming",
+                "Impressionist piano"
+              ],
+              "a": 0
+            },
+            {
+              "q": "In Indian classical music, a raga is...",
+              "o": [
+                "A melodic framework",
+                "A rhythmic cycle"
+              ],
+              "a": 0
+            },
+            {
+              "q": "In Indian classical music, a tala is...",
+              "o": [
+                "A melodic framework",
+                "A rhythmic cycle"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Which instrument is common in Indian classical music?",
+              "o": [
+                "Sitar",
+                "Koto",
+                "Djembe"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which is an East Asian instrument?",
+              "o": [
+                "Erhu",
+                "Tabla",
+                "Djembe"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Latin American music often combines...",
+              "o": [
+                "European, Indigenous and African influences",
+                "Only European influences"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Jazz began in the early 1900s in...",
+              "o": [
+                "New Orleans",
+                "Paris",
+                "Vienna"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Syncopation means...",
+              "o": [
+                "Accenting the off-beats",
+                "Playing very softly"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Folk music is...",
+              "o": [
+                "Passed down through generations",
+                "Always written by famous composers"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "listenlog",
+          "type": "text",
+          "title": "Listening activity: name that music",
+          "url": "",
+          "body": "## Be a music detective\n\nPlay a short clip of music from anywhere in the world. Without looking at the title, answer these questions:\n\n- Which region or tradition does it come from?\n- Which instruments can you hear?\n- What musical characteristics stand out (rhythm, melody, improvisation, tone color)?\n\nThen check your answers. Try five clips from five different places.\n\n## Keep a listening log\n\nWrite down what you found. Over time you will start recognizing instruments and styles."
+        }
+      ]
+    }
+  ]
+}
