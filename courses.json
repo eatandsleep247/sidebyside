@@ -1,10 +1,354 @@
 {
   "courses": [
     {
+      "id": "reading",
+      "title": "Reading Music",
+      "desc": "The staff, clefs, note names, rhythm, time signatures, and the signs and words on the page.",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "staff",
+          "type": "text",
+          "title": "The staff and clefs",
+          "url": "",
+          "body": "## The staff\n\nMusic is written on a staff: five lines and four spaces. Notes sit on the lines or in the spaces, and the higher a note sits, the higher it sounds.\n\nNotes are named with the first seven letters of the alphabet: A B C D E F G. After G the pattern starts again at A.\n\n## Clefs\n\nA clef at the start of the staff tells you which notes the lines and spaces mean.\n\n- Treble clef: used for higher instruments like violin, flute and trumpet, and for the right hand of the piano. It curls around the second line from the bottom, which is G.\n- Bass clef: used for lower instruments like cello, double bass and trombone, and for the left hand of the piano. Its two dots surround the second line from the top, which is F.\n- Alto clef: used by the viola. The middle line is C.\n\nThe piano joins a treble staff and a bass staff into the grand staff.\n\n## Remembering the notes\n\n- Treble lines, bottom to top: E G B D F (Every Good Boy Does Fine)\n- Treble spaces, bottom to top: F A C E (it spells FACE)\n- Bass lines, bottom to top: G B D F A (Good Boys Do Fine Always)\n- Bass spaces, bottom to top: A C E G (All Cows Eat Grass)\n\n## Ledger lines\n\nWhen a note is too high or too low for the staff, we add short extra lines called ledger lines. Middle C sits on a ledger line just below the treble staff, and just above the bass staff."
+        },
+        {
+          "id": "staff_v",
+          "type": "video",
+          "title": "Watch: how to read music",
+          "url": "https://www.youtube.com/watch?v=JFaKNR7eeJk",
+          "body": "A beginner’s guide to reading notes on the lines and spaces of the treble and bass clefs, including ledger lines.\n\nPause the video and name each note before the teacher does."
+        },
+        {
+          "id": "staffquiz",
+          "type": "quiz",
+          "title": "Staff check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "How many lines does a staff have?",
+              "o": [
+                "Four",
+                "Five",
+                "Six"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Which letters are used to name notes?",
+              "o": [
+                "A to G",
+                "A to Z"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The treble clef curls around which note?",
+              "o": [
+                "G",
+                "C",
+                "F"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The two dots of the bass clef surround which line?",
+              "o": [
+                "F",
+                "G",
+                "C"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The spaces of the treble clef spell...",
+              "o": [
+                "FACE",
+                "CAFE",
+                "BEAD"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which instrument reads alto clef?",
+              "o": [
+                "Viola",
+                "Flute",
+                "Trumpet"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Short extra lines for notes above or below the staff are called...",
+              "o": [
+                "Ledger lines",
+                "Bar lines"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The higher a note sits on the staff, the...",
+              "o": [
+                "Higher it sounds",
+                "Lower it sounds"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "values",
+          "type": "text",
+          "title": "Note values",
+          "url": "",
+          "body": "## How long is a note?\n\nThe shape of a note tells you how long to hold it. We measure length in beats. In 4/4 time, one beat is a quarter note.\n\n- Whole note: 4 beats\n- Half note: 2 beats\n- Quarter note: 1 beat\n- Eighth note: half a beat (two eighth notes make one beat)\n- Sixteenth note: a quarter of a beat\n\n## Dots and ties\n\nA dot after a note makes it half as long again. A dotted half note lasts 3 beats (2 plus 1). A tie joins two notes of the same pitch into one longer note.\n\n## Try it\n\nClap and count out loud: one whole note, two half notes, four quarter notes, then eight eighth notes. Each group fills exactly one bar of 4/4.\n\nThe names differ in the UK: semibreve (whole), minim (half), crotchet (quarter) and quaver (eighth)."
+        },
+        {
+          "id": "values_v",
+          "type": "video",
+          "title": "Watch: note values and rests",
+          "url": "https://www.youtube.com/watch?v=CMUYbXbWDe4",
+          "body": "A beginner video on whole, half, quarter and eighth notes, dotted notes and their matching rests.\n\nFollow along with a pen and paper and clap each rhythm."
+        },
+        {
+          "id": "rests",
+          "type": "text",
+          "title": "Rests and counting",
+          "url": "",
+          "body": "## Rests are silence\n\nA rest tells you to be silent for a certain number of beats. Every note value has a matching rest: whole rest, half rest, quarter rest and eighth rest. The whole rest hangs below a line and the half rest sits on top of a line, like a hat.\n\nSilence is part of the music, so keep counting through rests.\n\n## Counting\n\n- Count quarter-note beats as 1, 2, 3, 4\n- Count eighth notes as 1 and 2 and 3 and 4 and\n- Say the numbers out loud and tap your foot to keep the pulse steady\n\n## Why it matters\n\nIn an ensemble, if you stop counting during a rest you will come in too early or too late. Counting is one of the four ensemble skills."
+        },
+        {
+          "id": "count_v",
+          "type": "video",
+          "title": "Watch: counting rhythms",
+          "url": "https://www.youtube.com/watch?v=g1vFnQdRAdo",
+          "body": "An introduction to counting rhythms that include whole, half, quarter and eighth notes and their rests.\n\nCount aloud along with the examples and keep the beat going through the rests."
+        },
+        {
+          "id": "meter",
+          "type": "text",
+          "title": "Beats, bars and time signatures",
+          "url": "",
+          "body": "## Bars\n\nMusic is divided into bars (also called measures) by vertical bar lines. Each bar holds the same number of beats.\n\n## Time signatures\n\nThe time signature is two numbers stacked at the start of the music.\n\n- The top number tells you how many beats are in each bar\n- The bottom number tells you which note gets one beat (4 means a quarter note)\n\nSo 4/4 has four quarter-note beats per bar, 3/4 has three, and 2/4 has two. 4/4 is also called common time and is sometimes written as a C.\n\n## Feel the pulse\n\n- 2/4: strong, weak (like a march)\n- 3/4: strong, weak, weak (like a waltz)\n- 4/4: strong, weak, medium, weak\n\nThe first beat of a bar is the strongest. Count it a little louder in your head."
+        },
+        {
+          "id": "meter_v",
+          "type": "video",
+          "title": "Watch: time signatures, bars and barlines",
+          "url": "https://www.youtube.com/watch?v=mlZVQbFW0JA",
+          "body": "A lesson from the Royal Irish Academy of Music on basic time signatures (4/4, 3/4 and 2/4) and their relationship to bars, bar lines and counting.\n\nTry counting each example out loud."
+        },
+        {
+          "id": "ratequiz",
+          "type": "quiz",
+          "title": "Rhythm check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "In 4/4, how many beats does a whole note last?",
+              "o": [
+                "2",
+                "4",
+                "8"
+              ],
+              "a": 1
+            },
+            {
+              "q": "How many beats does a dotted half note last?",
+              "o": [
+                "2",
+                "3",
+                "4"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Two eighth notes equal...",
+              "o": [
+                "One quarter note",
+                "One half note"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A half note equals how many quarter notes?",
+              "o": [
+                "Two",
+                "Four"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The top number of a time signature tells you...",
+              "o": [
+                "How many beats are in each bar",
+                "Which note gets one beat"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which time signature feels like a waltz?",
+              "o": [
+                "3/4",
+                "2/4"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A rest means...",
+              "o": [
+                "Silence for a number of beats",
+                "Play louder"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which note lasts half a beat in 4/4?",
+              "o": [
+                "Eighth note",
+                "Quarter note",
+                "Half note"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "dyn",
+          "type": "text",
+          "title": "Dynamics",
+          "url": "",
+          "body": "## How loud?\n\nDynamics tell you how loud or soft to play. They are Italian words, usually written as letters below the staff.\n\n- pp (pianissimo): very soft\n- p (piano): soft\n- mp (mezzo piano): medium soft\n- mf (mezzo forte): medium loud\n- f (forte): loud\n- ff (fortissimo): very loud\n\n## Changing gradually\n\n- Crescendo (a hairpin that opens): gradually louder\n- Diminuendo or decrescendo (a hairpin that closes): gradually softer\n- sf or sfz (sforzando): a sudden strong accent\n\nDynamics are relative. Soft in a big orchestra is different from soft in a duet, so listen to the group.\n\nThe piano got its name from these words. Its full name, pianoforte, means soft-loud, because it could play both."
+        },
+        {
+          "id": "dyn_v",
+          "type": "video",
+          "title": "Watch: dynamic markings",
+          "url": "https://www.youtube.com/watch?v=bZfhbLaw-HM",
+          "body": "Professor Sharp explains the dynamic markings, from piano and forte to mezzo piano, mezzo forte and beyond.\n\nWhich dynamic would you use for a lullaby? For a battle scene?"
+        },
+        {
+          "id": "tempo",
+          "type": "text",
+          "title": "Tempo and articulation",
+          "url": "",
+          "body": "## Tempo\n\nTempo is the speed of the beat. It is often written in Italian at the top of the music, and sometimes as a number of beats per minute (BPM) that a metronome can show.\n\n- Largo: very slow and broad\n- Adagio: slow\n- Andante: walking pace\n- Moderato: moderate\n- Allegro: fast and bright\n- Vivace: lively\n- Presto: very fast\n\nWords that change the tempo:\n\n- Accelerando: gradually faster\n- Ritardando (rit.): gradually slower\n- A tempo: back to the original speed\n- Rubato: flexible time, stretching and returning\n- Fermata: hold the note longer than written\n\n## Articulation\n\nArticulation is how you start and shape each note.\n\n- Staccato (a dot above or below the note): short and detached\n- Legato (a curved slur over several notes): smooth and connected\n- Accent (>): a stronger start to the note\n- Tenuto (a short line): hold the note for its full length"
+        },
+        {
+          "id": "haydn_v",
+          "type": "video",
+          "title": "Watch: Haydn’s Surprise Symphony",
+          "url": "https://www.youtube.com/watch?v=xJxGPXL1A4I",
+          "body": "The second movement of Haydn’s Symphony No. 94, the “Surprise” Symphony, with an animated graphical score.\n\nThe movement begins with a gentle, quiet tune. Listen and watch for the sudden fortissimo chord. Why do you think Haydn wrote it?"
+        },
+        {
+          "id": "keysig",
+          "type": "text",
+          "title": "Sharps, flats and key signatures",
+          "url": "",
+          "body": "## Accidentals\n\nA sharp (♯) raises a note by a half step, a flat (♭) lowers it by a half step, and a natural (♮) cancels a sharp or flat. When one appears next to a note, it lasts until the end of that bar.\n\n## Key signatures\n\nSharps or flats written at the start of each line tell you the key of the piece. Every note with that letter name is sharp or flat for the whole piece.\n\nWhy? Because major and minor scales need certain sharps or flats to keep their whole-step and half-step patterns. For example, G major needs F♯ so that the last step of the scale is a half step.\n\n## A few key signatures\n\n- No sharps or flats: C major (or A minor)\n- One sharp (F♯): G major (or E minor)\n- Two sharps (F♯, C♯): D major (or B minor)\n- One flat (B♭): F major (or D minor)\n- Two flats (B♭, E♭): B♭ major (or G minor)\n\n## Relative minor\n\nEach major key shares its key signature with a relative minor, which starts on the sixth note of the major scale. C major and A minor both have no sharps or flats."
+        },
+        {
+          "id": "symbolquiz",
+          "type": "quiz",
+          "title": "Symbols and terms",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "The dynamic f (forte) means...",
+              "o": [
+                "Loud",
+                "Soft",
+                "Very fast"
+              ],
+              "a": 0
+            },
+            {
+              "q": "pp means...",
+              "o": [
+                "Very soft",
+                "Very loud"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A crescendo means...",
+              "o": [
+                "Gradually louder",
+                "Gradually softer"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Allegro means...",
+              "o": [
+                "Fast and bright",
+                "Very slow"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Largo means...",
+              "o": [
+                "Very slow and broad",
+                "Very fast"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Staccato means...",
+              "o": [
+                "Short and detached",
+                "Smooth and connected"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A slur over several notes asks you to play...",
+              "o": [
+                "Legato, smooth and connected",
+                "Staccato"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Ritardando means...",
+              "o": [
+                "Gradually slower",
+                "Gradually faster"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A sharp (♯) raises a note by...",
+              "o": [
+                "A half step",
+                "A whole step"
+              ],
+              "a": 0
+            },
+            {
+              "q": "One sharp (F♯) in the key signature means the key is...",
+              "o": [
+                "G major (or E minor)",
+                "F major (or D minor)",
+                "C major"
+              ],
+              "a": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "theory",
       "title": "Music Theory Basics",
-      "order": 1,
       "desc": "The language of music: half steps, whole steps, and major and minor scales.",
+      "order": 2,
       "lessons": [
         {
           "id": "what",
@@ -19,6 +363,13 @@
           "title": "Half steps and whole steps",
           "url": "",
           "body": "## Intervals\n\nAn interval is the distance between two notes. The smallest interval in traditional Western music is the half step.\n\n- Half step: the distance from one note to the very next closest note, higher or lower. On a piano, it is one key to the key right next to it, black or white.\n- Whole step: two half steps, so you skip over the note in between.\n\n## Examples\n\n- E to F is a half step (no black key between them)\n- B to C is a half step\n- C to D is a whole step (C♯ sits in between)\n- G to A is a whole step\n\n## Sharps and flats\n\nA sharp (♯) raises a note by a half step. A flat (♭) lowers it by a half step. So A to B♭ is a half step, and E♭ to F is a whole step.\n\nRemember that some notes share a sound. B♯ sounds the same as C, and E♯ sounds the same as F."
+        },
+        {
+          "id": "steps_v",
+          "type": "video",
+          "title": "Watch: half steps, whole steps and the major scale",
+          "url": "https://www.youtube.com/watch?v=3qSQxfdDzNA",
+          "body": "A short video on what whole steps and half steps are, and how they combine into the major scale pattern.\n\nTry this while you watch:\n\n- Pause and say whether each step is whole or half before the video tells you\n- Play the major scale on your instrument and listen for the two half steps"
         },
         {
           "id": "stepquiz",
@@ -102,6 +453,13 @@
           "body": "## Scales are patterns\n\nA scale is a set of notes arranged by step. What makes a scale major or minor is the pattern of whole steps (W) and half steps (H) between its notes.\n\n## Major scales\n\nMajor keys often sound happy and uplifting. A major scale follows this pattern:\n\nW, W, H, W, W, W, H\n\nTry it starting on C: C D E F G A B C. That is all white keys on a piano.\n\n## Natural minor scales\n\nMinor keys often sound sad, serious or spooky. A natural minor scale follows this pattern:\n\nW, H, W, W, H, W, W\n\nTry it starting on A: A B C D E F G A. Also all white keys!\n\n## Not always!\n\nNot all major music is happy and not all minor music is sad. Fast, exciting pieces can be in minor keys, and slow, gentle pieces can be in major keys. The scale gives the color, but tempo, rhythm, dynamics and the performer shape the feeling."
         },
         {
+          "id": "minor_v",
+          "type": "video",
+          "title": "Watch: the natural minor scale",
+          "url": "https://www.youtube.com/watch?v=qyPDwery43o",
+          "body": "This video builds the natural minor scale from the whole-step and half-step pattern and also introduces relative keys.\n\nCompare it with the major scale pattern from this course. Where does the first half step fall in each one?"
+        },
+        {
           "id": "keyquiz",
           "type": "quiz",
           "title": "Major or minor?",
@@ -172,10 +530,132 @@
       ]
     },
     {
+      "id": "orchestra",
+      "title": "The Orchestra and Its Instruments",
+      "desc": "Meet the four instrument families, see where everyone sits, and take a closer look at the strings.",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "families",
+          "type": "text",
+          "title": "The four instrument families",
+          "url": "",
+          "body": "## An orchestra has four families\n\nA symphony orchestra usually has about 70 to 100 players, grouped into four families by how they make sound.\n\n- Strings: violin, viola, cello, double bass and harp. The sound comes from vibrating strings, played with a bow or plucked.\n- Woodwinds: flute, piccolo, oboe, clarinet and bassoon. The sound comes from air across an edge or through a reed.\n- Brass: trumpet, French horn, trombone and tuba. The player buzzes their lips into a mouthpiece.\n- Percussion: timpani, snare drum, bass drum, cymbals, xylophone and more. The sound comes from hitting, shaking or scraping.\n\nThe piano, celesta and organ are keyboard instruments that sometimes join in.\n\n## Why so many?\n\nEach instrument has its own tone color, also called timbre. Composers mix them like paints. Remember Peter and the Wolf: the flute is the bird and the French horn is the wolf."
+        },
+        {
+          "id": "britten_v",
+          "type": "video",
+          "title": "Watch: The Young Person’s Guide to the Orchestra",
+          "url": "https://www.youtube.com/watch?v=Fqx54M-KEAc",
+          "body": "Michael Tilson Thomas and the New World Symphony perform Britten’s Young Person’s Guide to the Orchestra.\n\nBritten wrote this piece in the 1940s to introduce the instruments. The whole orchestra plays a theme by the composer Henry Purcell, then each family and each instrument takes a turn, and everyone comes back together at the end.\n\nListen for how the same tune sounds different on each instrument. Which instrument is your favorite?"
+        },
+        {
+          "id": "seating",
+          "type": "text",
+          "title": "Where everyone sits",
+          "url": "",
+          "body": "## The layout\n\nOrchestras sit in a fan shape facing the conductor, with instruments grouped by family.\n\n- The strings sit closest to the conductor, at the front\n- The woodwinds sit in the middle\n- The brass sit behind the woodwinds\n- The percussion sit at the back, including the timpani\n\nThe exact seating can vary from orchestra to orchestra.\n\n## Sections and leaders\n\nEach family is divided into sections, such as the first violins, second violins, violas, cellos and basses. The first player in each section is the principal.\n\nThe principal first violinist is the concertmaster, the leader of the strings. Before a concert, the concertmaster helps the orchestra tune, usually to an A played by the oboe.\n\n## Think about it\n\nWhy do you think the loudest instruments sit at the back?"
+        },
+        {
+          "id": "strings",
+          "type": "text",
+          "title": "The string family up close",
+          "url": "",
+          "body": "## Four bowed instruments\n\nThe main string instruments, from highest to lowest, are the violin, viola, cello and double bass. They look alike but get bigger and lower.\n\n## How they are tuned\n\nViolins, violas and cellos are tuned in fifths. Double basses are tuned in fourths.\n\n- Violin: G, D, A, E\n- Viola: C, G, D, A (a fifth lower than the violin)\n- Cello: C, G, D, A (an octave lower than the viola)\n- Double bass: E, A, D, G\n\n## Ways to play\n\n- Arco: with the bow\n- Pizzicato: plucked with the fingers\n- Tremolo: very fast repeated bow strokes\n- Vibrato: a small wobble in the pitch from the left hand that warms the sound\n\n## Clefs\n\nViolins read treble clef. Violas read alto clef. Cellos mostly read bass clef. Double basses sound an octave lower than written."
+        },
+        {
+          "id": "orchquiz",
+          "type": "quiz",
+          "title": "Orchestra check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "The French horn belongs to which family?",
+              "o": [
+                "Brass",
+                "Woodwinds",
+                "Strings"
+              ],
+              "a": 0
+            },
+            {
+              "q": "The oboe belongs to which family?",
+              "o": [
+                "Woodwinds",
+                "Brass",
+                "Percussion"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Timpani belong to which family?",
+              "o": [
+                "Percussion",
+                "Strings"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Plucking a string is called...",
+              "o": [
+                "Pizzicato",
+                "Arco",
+                "Legato"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which string instrument reads alto clef?",
+              "o": [
+                "Viola",
+                "Cello",
+                "Violin"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Who leads the strings and helps the orchestra tune?",
+              "o": [
+                "The concertmaster",
+                "The timpanist"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which string instrument is the highest?",
+              "o": [
+                "Violin",
+                "Double bass"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Brass players make sound by...",
+              "o": [
+                "Buzzing their lips",
+                "Vibrating a reed"
+              ],
+              "a": 0
+            },
+            {
+              "q": "In Peter and the Wolf, the bird is played by...",
+              "o": [
+                "Flute",
+                "French horn",
+                "Bassoon"
+              ],
+              "a": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "compose",
       "title": "Composition",
-      "order": 2,
       "desc": "How composers put music together: neighbor tones, chords and cadences.",
+      "order": 4,
       "lessons": [
         {
           "id": "intro",
@@ -199,11 +679,25 @@
           "body": "## Building chords\n\nYou can build a chord starting on any note of a scale. The most common chords are triads: a starting note plus every other note above it (for example C, E, G).\n\nChords are named with Roman numerals that show where they sit in the scale. I is built on the first note, IV on the fourth, V on the fifth. Capital letters are major chords and lowercase letters are minor chords, like vi.\n\n## Cadences\n\nA cadence is how a musical phrase ends, like punctuation in a sentence.\n\n- Authentic cadence (V to I): feels like a full stop. It is called perfect when both chords are in root position and the melody ends on the home note, and imperfect otherwise.\n- Plagal cadence (IV to I): the gentle “Amen” sound at the end of a hymn\n- Half cadence (ending on V): feels like a comma or a question, waiting for more\n- Deceptive cadence (V to vi): you expect I but get a surprise\n\n## Listen for it\n\nPick a song you love and listen to the end of each phrase. Does it feel finished, like a question, or like a surprise?"
         },
         {
+          "id": "cad_v",
+          "type": "video",
+          "title": "Watch: cadences",
+          "url": "https://www.youtube.com/watch?v=km6Ag9d8wgQ",
+          "body": "A music professor explains the deceptive, plagal and half cadences and gives examples from classical and contemporary music.\n\nAfter each example, pause and try to name the cadence before the explanation. Remember:\n\n- Authentic: V to I\n- Plagal: IV to I\n- Half: ends on V\n- Deceptive: V to vi"
+        },
+        {
           "id": "minuet",
           "type": "text",
           "title": "Example: Minuet in G",
           "url": "",
           "body": "## A closer look\n\nThe Minuet in G major is a famous beginner piece that is usually credited to J.S. Bach, though historians now think it was written by another composer from his time, Christian Petzold.\n\nIt stays in one key and uses simple chords, so it shows clearly how a composer plays with home, tension and return:\n\n- Home: G major (I)\n- Tension: D major (V)\n- A gentler color: A minor (ii)\n- Back home: D (V) to G (I), a perfect authentic cadence\n\n## Listen and notice\n\n- Does the melody move mostly by step or by jump?\n- Where do the phrases end?\n- Which cadence do you hear at the end of each phrase?"
+        },
+        {
+          "id": "minuet_v",
+          "type": "video",
+          "title": "Listen: Minuet in G",
+          "url": "https://www.youtube.com/watch?v=4Sx7iGB51sg",
+          "body": "A performance of the Minuet in G major from the Notebook for Anna Magdalena Bach, written by Christian Petzold.\n\nListen for:\n\n- Melodies that move mostly by step\n- The phrases ending, and what kind of cadence each one has\n- The moment the music comes home to G"
         },
         {
           "id": "compquiz",
@@ -293,9 +787,9 @@
     },
     {
       "id": "history",
-      "title": "Composers and Music History",
-      "order": 3,
-      "desc": "A journey through the eras of classical music and the people who shaped them.",
+      "title": "Music History I: Baroque to Romantic",
+      "desc": "From Bach and Handel to Mozart, Beethoven, Tchaikovsky and Rachmaninoff.",
+      "order": 5,
       "lessons": [
         {
           "id": "timeline",
@@ -305,11 +799,32 @@
           "body": "## Eight big periods\n\nWestern classical music is often divided into periods: Ancient, Medieval, Renaissance, Baroque, Classical, Romantic, Impressionist and Contemporary.\n\nEach period has its own sound, instruments and ideas, but they overlap and influence each other. Composers did not wake up one day and decide to switch eras!\n\n## Approximate dates\n\n- Baroque: 1600 to 1750\n- Classical: about 1750 to 1820\n- Romantic: about 1820 to 1900\n- Impressionist: about 1890 to 1920\n- Contemporary: the 20th century up to today\n\n## Fun fact\n\nAt the 1913 premiere of Stravinsky’s The Rite of Spring in Paris, the audience reacted so loudly that the evening is remembered as a riot. New music can be shocking!"
         },
         {
+          "id": "rite_v",
+          "type": "video",
+          "title": "Watch: The Rite of Spring (animated score)",
+          "url": "https://www.youtube.com/watch?v=02tkp6eeh40",
+          "body": "Stravinsky’s ballet The Rite of Spring premiered in Paris in 1913, and the audience reacted so loudly that the night is remembered as a riot.\n\nThis is Part 1 of an animated graphical score by Stephen Malinowski, set to a synthesized recording, so you can follow the music with your eyes as you listen.\n\nAsk yourself:\n\n- What is shocking about the rhythm?\n- How many instruments are playing at once?\n- Would this have sounded strange to people used to Mozart?"
+        },
+        {
           "id": "baroque",
           "type": "text",
           "title": "The Baroque era: Bach and Handel",
           "url": "",
           "body": "## Baroque music (1600 to 1750)\n\nBaroque music was intricate and ornate, like a fancy decorated palace. Composers wrote for harpsichords, organs and small orchestras, and music was often performed in royal courts and churches.\n\n## Johann Sebastian Bach (1685 to 1750)\n\nBach was a German composer and organist who wrote over 1,000 works, including cantatas, orchestral suites and the Brandenburg Concertos. He worked as a church musician for much of his life.\n\nHe was a master of counterpoint, where several melodies play at the same time and fit together. In a fugue, one voice starts a tune and the others enter one after another, copying it. His Toccata and Fugue in D Minor is one of the most recognized pieces in all of classical music.\n\nAlso try: the Cello Suites and the solo violin sonatas and partitas.\n\n## George Frideric Handel (1685 to 1759)\n\nHandel was a German-British composer who became famous in England writing operas, oratorios and orchestral works for the royal court. His Messiah includes the “Hallelujah” chorus, and his Water Music was written for a royal boat party on the River Thames."
+        },
+        {
+          "id": "bach_v",
+          "type": "video",
+          "title": "Listen: Bach, Toccata and Fugue in D minor",
+          "url": "https://www.youtube.com/watch?v=Nnuq9PXbywA",
+          "body": "Organist Hans-André Stamm plays Bach’s Toccata and Fugue in D minor on the Trost organ of the Stadtkirche in Waltershausen, Germany.\n\nListen for:\n\n- The dramatic opening, a toccata that sounds improvised\n- The fugue, where one voice starts a tune and the others copy it one by one\n- The huge range of the organ, from deep pedal notes to high pipes"
+        },
+        {
+          "id": "handel_v",
+          "type": "video",
+          "title": "Listen: Handel, Hallelujah Chorus",
+          "url": "https://www.youtube.com/watch?v=weFJHtcxJt0",
+          "body": "Six hundred singers from the Sydney Philharmonia Choirs join the Sydney Philharmonia Orchestra to perform the Hallelujah chorus from Handel’s Messiah.\n\nListen for:\n\n- The famous opening “Hallelujah” shout\n- Different voice parts echoing each other (counterpoint again!)\n- How the choir and orchestra build to a grand ending"
         },
         {
           "id": "classical",
@@ -319,6 +834,20 @@
           "body": "## Classical music (about 1750 to 1820)\n\nClassical music values elegance, balance and clarity. Joseph Haydn, known as the “Father of the Symphony,” helped shape the form that Mozart and Beethoven built on.\n\n## Wolfgang Amadeus Mozart\n\nMozart began composing at age 5 and toured Europe as a child performer. He wrote over 600 works before his life was tragically cut short by illness. His music has elegant melodies, balance and clarity, and he wrote operas, symphonies and concertos. Listen to Symphony No. 40, The Magic Flute and his violin concertos. He often wrote music very quickly!\n\n## Ludwig van Beethoven\n\nBeethoven broke and changed the rules of music. He expanded the symphony, made music more emotionally intense, and bridged the Classical and Romantic periods. He gradually lost his hearing and became deaf, and still composed Symphony No. 5, Symphony No. 9 and the Moonlight Sonata.\n\nHe is often quoted as saying that music should strike fire from the human soul."
         },
         {
+          "id": "mozart_v",
+          "type": "video",
+          "title": "Watch: Mozart, Symphony No. 40 (animated score)",
+          "url": "https://www.youtube.com/watch?v=fT4KjUwL3lE",
+          "body": "The first movement of Mozart’s Symphony No. 40 in G minor, with a scrolling bar-graph score by Stephen Malinowski. Each bar shows a note as it plays.\n\nWatch for:\n\n- The restless opening melody in the violins\n- Where the melody moves between instruments\n- A minor-key piece that still sounds elegant and balanced"
+        },
+        {
+          "id": "beeth_v",
+          "type": "video",
+          "title": "Listen: Beethoven, Symphony No. 5",
+          "url": "https://www.youtube.com/watch?v=Si-61pmHovc",
+          "body": "The BBC Symphony Orchestra conducted by Grant Llewellyn plays the first movement of Beethoven’s Fifth Symphony.\n\nListen for:\n\n- The famous four-note opening and how it keeps coming back\n- How Beethoven builds huge energy from a tiny idea\n- Strong contrasts between loud and soft"
+        },
+        {
           "id": "romantic",
           "type": "text",
           "title": "Tchaikovsky and Rachmaninoff",
@@ -326,27 +855,34 @@
           "body": "## Romantic music (about 1820 to 1900)\n\nRomantic composers put big emotions, personal expression and rich orchestral color at the center of their music.\n\n## Pyotr Ilyich Tchaikovsky\n\nTchaikovsky’s music has memorable melodies, strong emotions and colorful orchestration. His famous works include Swan Lake, The Nutcracker, his Violin Concerto and Symphony No. 5. Many people love his music because it feels cinematic and emotional.\n\n## Sergei Rachmaninoff\n\nRachmaninoff is known for rich harmonies, virtuosic piano writing and sweeping melodies. Listen to his Piano Concerto No. 2, Rhapsody on a Theme of Paganini and Symphonic Dances. He is sometimes called one of the last Romantics, because he kept writing in the Romantic style into the 20th century.\n\nInteresting fact: after the failure of his First Symphony he suffered from severe writer’s block, and it took him years to compose again."
         },
         {
-          "id": "modern",
-          "type": "text",
-          "title": "Debussy, Prokofiev and John Williams",
-          "url": "",
-          "body": "## Impressionism (1890 to 1920)\n\nImpressionist music is like a painting made of sound. Instead of telling a clear story, the music floats and shimmers, and you imagine oceans, moonlight or misty gardens.\n\nClaude Debussy (1862 to 1918) was a French composer who loved nature and used music to describe water, wind and light. His most famous piece, Clair de Lune, paints a picture of moonlight. Listen for rippling notes and soft sounds.\n\n## The Contemporary era\n\nContemporary music is being written right now! Composers use exciting new sounds, bold rhythms and even electronic instruments. It can be dramatic, playful or surprising. There are no limits.\n\nSergei Prokofiev (1891 to 1953) was a bold Russian composer who started piano at age 5. In his Peter and the Wolf, each character has its own instrument: a flute for the bird, a French horn for the wolf, and more.\n\n## Music for movies\n\nJohn Williams wrote the music for Star Wars, Harry Potter, Jurassic Park and Indiana Jones. He uses leitmotifs (short musical ideas tied to a character or idea), large orchestras and memorable themes."
+          "id": "tchai_v",
+          "type": "video",
+          "title": "Listen: Tchaikovsky, Waltz of the Flowers",
+          "url": "https://www.youtube.com/watch?v=Zp1aDnVySf8",
+          "body": "Conductor Semyon Bychkov leads the Royal Concertgebouw Orchestra in the Waltz of the Flowers from Tchaikovsky’s ballet The Nutcracker.\n\nListen for:\n\n- The waltz rhythm: strong, weak, weak (3/4 time)\n- The harp opening and the sweeping string melody\n- The colorful way Tchaikovsky mixes instruments"
         },
         {
-          "id": "eraquiz",
+          "id": "rach_v",
+          "type": "video",
+          "title": "Listen: Rachmaninoff, Piano Concerto No. 2",
+          "url": "https://www.youtube.com/watch?v=PSJdLkN8Ki4",
+          "body": "Pianist Krystian Zimerman and conductor Seiji Ozawa perform the first movement of Rachmaninoff’s Piano Concerto No. 2 with the Boston Symphony Orchestra.\n\nListen for:\n\n- The slow, growing piano chords at the start\n- The big sweeping melodies that feel like a film score\n- How the piano and orchestra take turns leading"
+        },
+        {
+          "id": "eraquiz1",
           "type": "quiz",
-          "title": "Era and composer quiz",
+          "title": "Baroque to Romantic quiz",
           "url": "",
           "body": "",
           "qs": [
             {
-              "q": "Which era is often described as “a painting made of sound”?",
+              "q": "Which era lasted from about 1600 to 1750?",
               "o": [
                 "Baroque",
-                "Impressionist",
-                "Classical"
+                "Romantic",
+                "Impressionist"
               ],
-              "a": 1
+              "a": 0
             },
             {
               "q": "Toccata and Fugue in D Minor is by...",
@@ -365,24 +901,6 @@
                 "Mozart"
               ],
               "a": 0
-            },
-            {
-              "q": "Clair de Lune was written by...",
-              "o": [
-                "Mozart",
-                "Debussy",
-                "Tchaikovsky"
-              ],
-              "a": 1
-            },
-            {
-              "q": "In Peter and the Wolf, which instrument plays the wolf?",
-              "o": [
-                "Flute",
-                "French horn",
-                "Violin"
-              ],
-              "a": 1
             },
             {
               "q": "Who is known as the “Father of the Symphony”?",
@@ -412,6 +930,95 @@
               "a": 0
             },
             {
+              "q": "Rachmaninoff suffered writer’s block after which piece failed?",
+              "o": [
+                "His First Symphony",
+                "Piano Concerto No. 2"
+              ],
+              "a": 0
+            },
+            {
+              "q": "In a fugue, one voice starts a tune and the others...",
+              "o": [
+                "Copy it one after another",
+                "Play only chords",
+                "Stop playing"
+              ],
+              "a": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history2",
+      "title": "Music History II: Modern Music and Voices You May Not Know",
+      "desc": "Impressionism, film music, folk influences, and composers who were left out of the history books.",
+      "order": 6,
+      "lessons": [
+        {
+          "id": "modern",
+          "type": "text",
+          "title": "Debussy, Prokofiev and John Williams",
+          "url": "",
+          "body": "## Impressionism (1890 to 1920)\n\nImpressionist music is like a painting made of sound. Instead of telling a clear story, the music floats and shimmers, and you imagine oceans, moonlight or misty gardens.\n\nClaude Debussy (1862 to 1918) was a French composer who loved nature and used music to describe water, wind and light. His most famous piece, Clair de Lune, paints a picture of moonlight. Listen for rippling notes and soft sounds.\n\n## The Contemporary era\n\nContemporary music is being written right now! Composers use exciting new sounds, bold rhythms and even electronic instruments. It can be dramatic, playful or surprising. There are no limits.\n\nSergei Prokofiev (1891 to 1953) was a bold Russian composer who started piano at age 5. In his Peter and the Wolf, each character has its own instrument: a flute for the bird, a French horn for the wolf, and more.\n\n## Music for movies\n\nJohn Williams wrote the music for Star Wars, Harry Potter, Jurassic Park and Indiana Jones. He uses leitmotifs (short musical ideas tied to a character or idea), large orchestras and memorable themes."
+        },
+        {
+          "id": "clair_v",
+          "type": "video",
+          "title": "Listen: Debussy, Clair de Lune",
+          "url": "https://www.youtube.com/watch?v=-ip64cG7gK4",
+          "body": "Pianist Angela Hewitt performs Debussy’s “Clair de lune” live at Koerner Hall in Toronto for the Royal Conservatory of Music.\n\nListen for:\n\n- Rippling, floating sounds, like moonlight on water\n- Soft dynamics and the gentle use of the pedal\n- How the music suggests a mood instead of telling a story"
+        },
+        {
+          "id": "peter_v",
+          "type": "video",
+          "title": "Listen: Prokofiev, Peter and the Wolf",
+          "url": "https://www.youtube.com/watch?v=msfxUCotlYE",
+          "body": "André Previn narrates Prokofiev’s Peter and the Wolf with the Royal Philharmonic Orchestra.\n\nListen for each character’s instrument. The bird is the flute and the wolf is the French horn. Can you find the others?"
+        },
+        {
+          "id": "williams_v",
+          "type": "video",
+          "title": "Watch: John Williams, Star Wars Main Title",
+          "url": "https://www.youtube.com/watch?v=we3VEI5pmqo",
+          "body": "The Danish National Symphony Orchestra plays the Star Wars Main Title live in a tribute concert to John Williams.\n\nListen for:\n\n- The bold brass fanfare that opens the piece\n- The heroic main theme, a leitmotif that returns throughout the films\n- How a full symphony orchestra creates a movie-sized sound"
+        },
+        {
+          "id": "eraquiz2",
+          "type": "quiz",
+          "title": "Modern music quiz",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "Which era is often described as “a painting made of sound”?",
+              "o": [
+                "Baroque",
+                "Impressionist",
+                "Classical"
+              ],
+              "a": 1
+            },
+            {
+              "q": "Clair de Lune was written by...",
+              "o": [
+                "Mozart",
+                "Debussy",
+                "Tchaikovsky"
+              ],
+              "a": 1
+            },
+            {
+              "q": "In Peter and the Wolf, which instrument plays the wolf?",
+              "o": [
+                "Flute",
+                "French horn",
+                "Violin"
+              ],
+              "a": 1
+            },
+            {
               "q": "A leitmotif is...",
               "o": [
                 "A very loud ending",
@@ -421,10 +1028,19 @@
               "a": 1
             },
             {
-              "q": "Rachmaninoff suffered writer’s block after which piece failed?",
+              "q": "Who composed the music for Star Wars?",
               "o": [
-                "His First Symphony",
-                "Piano Concerto No. 2"
+                "John Williams",
+                "Prokofiev",
+                "Debussy"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Contemporary music is...",
+              "o": [
+                "Being written right now",
+                "Only from the 1700s"
               ],
               "a": 0
             }
@@ -438,11 +1054,53 @@
           "body": "## Nationalism in music\n\nMany composers have used the folk melodies and traditions of their homelands in their music. This is called musical nationalism, and it celebrates a people’s identity and culture.\n\n## Antonín Dvořák\n\nDvořák was a Czech composer who used folk melodies in his music to celebrate Czech culture. In the 1890s he lived and taught in America, and he greatly influenced American music.\n\nWhile in America he wrote his New World Symphony, inspired by spirituals, folk songs and American landscapes. Listen to the famous slow movement and the energetic fourth movement.\n\n## Think about it\n\nDvořák heard music in a new country and made it part of his own style. What sounds from your community or family could end up in a piece of music?"
         },
         {
+          "id": "dvorak_v",
+          "type": "video",
+          "title": "Listen: Dvořák, New World Symphony, finale",
+          "url": "https://www.youtube.com/watch?v=pGdtkUiKaA8",
+          "body": "The Vienna Philharmonic plays the fourth movement, Allegro con fuoco, of Dvořák’s Symphony No. 9, “From the New World.”\n\nListen for:\n\n- The powerful opening theme in the brass\n- Melodies that feel like folk songs\n- How the energy keeps building to the end"
+        },
+        {
           "id": "voices",
           "type": "text",
           "title": "Voices you may not have heard",
           "url": "",
           "body": "## Looking at the fuller picture\n\nMany amazing composers were left out of history books for a long time. Meet five of them.\n\n## Florence Price\n\nFlorence Price grew up in Arkansas and later moved to Chicago to study music. In 1933 she became the first African American woman to have a symphony performed by a major U.S. orchestra. She combined classical forms with spirituals and African American folk songs. Try her Symphony No. 1 and her violin concertos.\n\n## Samuel Coleridge-Taylor\n\nBorn in England in 1875 to an English mother and a father from Sierra Leone, he was nicknamed the “African Mahler” for his powerful, dramatic music. His most famous work, Hiawatha’s Wedding Feast, was incredibly popular in his lifetime.\n\n## Fanny Mendelssohn\n\nFanny was the sister of Felix Mendelssohn and just as talented. She wrote over 450 pieces, but many were not published in her lifetime because of strict rules about women composers. She hosted famous Sunday concerts in her home featuring her own music.\n\n## Clara Schumann\n\nOne of the most celebrated pianists of the 1800s, Clara performed all over Europe. She composed, toured and raised eight children, all while building a career of her own beside her husband, the composer Robert Schumann.\n\n## Daniel Bernard Roumain (DBR)\n\nDBR is a Haitian-American composer, violinist, educator and activist. He blends classical music with hip-hop, rock, jazz and other styles, and his music explores identity, social justice and community. He has worked with major orchestras and is passionate about working with students."
+        },
+        {
+          "id": "price_v",
+          "type": "video",
+          "title": "Watch: Florence Price, Symphony No. 1",
+          "url": "https://www.youtube.com/watch?v=Qbz1kNZrXP8",
+          "body": "The New York Youth Symphony, conducted by Michael Repper, plays an excerpt from the first movement of Florence Price’s Symphony No. 1 in E minor.\n\nThis is the symphony that the Chicago Symphony Orchestra premiered in 1933. Listen for:\n\n- Melodies that sound like spirituals and folk songs\n- How a youth orchestra brings the music to life"
+        },
+        {
+          "id": "coleridge_v",
+          "type": "video",
+          "title": "Listen: Coleridge-Taylor, Hiawatha’s Wedding Feast",
+          "url": "https://www.youtube.com/watch?v=mpBGih0GmY4",
+          "body": "A 1962 recording of Samuel Coleridge-Taylor’s Hiawatha’s Wedding Feast with the Royal Choral Society and the Philharmonia Orchestra, conducted by Malcolm Sargent, with tenor Richard Lewis.\n\nListen for the tenor’s story-telling melody and the full chorus joining in."
+        },
+        {
+          "id": "fanny_v",
+          "type": "video",
+          "title": "Watch: Fanny Mendelssohn, Piano Trio",
+          "url": "https://www.youtube.com/watch?v=ltLopSoAf0U",
+          "body": "An animated score of Fanny Mendelssohn Hensel’s Piano Trio in D minor, Op. 11, performed by the Claremont Trio.\n\nIt is written for violin, cello and piano. Follow along and notice:\n\n- Which instrument has the melody at each moment\n- How the three players answer each other"
+        },
+        {
+          "id": "clara_v",
+          "type": "video",
+          "title": "Listen: Clara Schumann, Three Romances",
+          "url": "https://www.youtube.com/watch?v=G2yVMWbslCM",
+          "body": "Violinist Janine Jansen and pianist Denis Kozhukhin perform Clara Schumann’s Three Romances for Violin and Piano, Op. 22, written in 1853.\n\nListen for the singing violin line and how the piano supports it. Which romance is your favorite?"
+        },
+        {
+          "id": "dbr_v",
+          "type": "video",
+          "title": "Watch: Daniel Bernard Roumain and the New Jersey Symphony",
+          "url": "https://www.youtube.com/watch?v=htj5iOmNy44",
+          "body": "A profile of Daniel Bernard Roumain (DBR), the New Jersey Symphony’s Resident Artistic Catalyst, and the debut of a new piece he wrote for the orchestra.\n\nThink about: how does DBR’s music mix classical instruments with other styles, and what story does it tell?"
         },
         {
           "id": "voicesquiz",
@@ -525,8 +1183,8 @@
     {
       "id": "ensemble",
       "title": "Playing in an Ensemble",
-      "order": 4,
       "desc": "Listening, balance and teamwork, plus an introduction to conducting.",
+      "order": 7,
       "lessons": [
         {
           "id": "together",
@@ -548,6 +1206,13 @@
           "title": "Melody or accompaniment?",
           "url": "",
           "body": "## Two jobs in the music\n\nThe melody is the main tune, the part you would hum or sing. The accompaniment supports the melody with chords, bass lines and rhythm.\n\n## Clues for finding the melody\n\n- It is often the highest or most singable line\n- It usually has the most memorable shape\n- Accompaniment often repeats patterns or holds long notes\n\nIt can be hard to tell without context, so use your ears and look for clues.\n\n## Melody can move\n\nIn a string quartet (first violin, second violin, viola and cello), the melody often passes from one player to another. Sometimes it is not clear who has it, or it changes quickly. When that happens, just listen closely and observe.\n\n## Try it\n\nPlay a recording of a string quartet and write down who you think has the melody each time it changes. Compare with a friend."
+        },
+        {
+          "id": "quartet_v",
+          "type": "video",
+          "title": "Watch: a string quartet animated score",
+          "url": "https://www.youtube.com/watch?v=Qas2fRGppe0",
+          "body": "The Pyxis Quartet plays Beethoven’s String Quartet Op. 18 No. 1, with an animated score by Stephen Malinowski.\n\nEach colored bar is a note. Try this:\n\n- Follow the top line. Is it always the same instrument?\n- Notice when the melody moves to another player\n- Look for moments when everyone plays together and moments when just one player stands out"
         },
         {
           "id": "ensquiz",
@@ -618,11 +1283,25 @@
           "body": "## The visual leader\n\nA conductor is the visual leader of an ensemble. Conductors help musicians stay together, understand the tempo, shape the dynamics and enter at the right time.\n\nThink about what would happen if a big group played without one!\n\n## Two hands, two jobs\n\nConductors use the right hand for the beat and tempo, and the left hand for expression (dynamics and phrasing).\n\nRight hand = time. Left hand = music.\n\n## The baton\n\nMany conductors hold a baton, a thin stick that makes the beat easier to see. Many choir and chamber conductors choose not to use one.\n\n## A little history\n\nEarly ensembles were often led by a violinist, a keyboard player or the composer. In the Romantic era orchestras became much larger, and important conductors began to emerge. Today conductors are both musical leaders and interpreters of the music."
         },
         {
+          "id": "schwarz_v",
+          "type": "video",
+          "title": "Watch: a conducting lesson on Beethoven’s Fifth",
+          "url": "https://www.youtube.com/watch?v=m9h7Vt8ZjqE",
+          "body": "Conductor Gerard Schwarz gives a conducting lesson on the first movement of Beethoven’s Symphony No. 5, with the All Star Orchestra.\n\nWatch the conductor’s hands. Which hand keeps the beat? What does the other hand do?"
+        },
+        {
           "id": "conduct2",
           "type": "text",
           "title": "Beat patterns",
           "url": "",
           "body": "## The basic patterns\n\n- 4/4: down, left, right, up\n- 2/4: down, up\n- 3/4: down, right (out), up\n\n## Try it\n\nStart with a slow tempo and conduct 4/4 along with a recording. Make your motions clear. Then experiment on your own with the 2/4 and 3/4 patterns.\n\n## The preparation beat\n\nThe prep beat is extremely important! It tells musicians when to breathe, when to begin, what tempo to use and what character to play. A good prep beat answers three questions:\n\n- When?\n- How fast?\n- What style?\n\n## The invisible box\n\nConducting happens inside an invisible box. Keep your patterns consistent and easy to read, and make gestures that are not too large or too small. Clear beats are more important than fancy movements."
+        },
+        {
+          "id": "pattern_v",
+          "type": "video",
+          "title": "Watch: how to conduct 4/4, 3/4 and 2/4",
+          "url": "https://www.youtube.com/watch?v=DdvHUJ88tao",
+          "body": "Conductor Michelle Willis shows the basic beat patterns for 4/4, 3/4 and 2/4 in a free conducting course.\n\nStand up and try each pattern along with the video. Keep your motions clear and your tempo steady."
         },
         {
           "id": "conduct3",
@@ -728,8 +1407,8 @@
     {
       "id": "perform",
       "title": "Musicality and Performing",
-      "order": 5,
       "desc": "Playing with feeling, handling nerves and getting ready to perform for others.",
+      "order": 8,
       "lessons": [
         {
           "id": "musical",
@@ -737,6 +1416,20 @@
           "title": "Right notes vs. a great performance",
           "url": "",
           "body": "## What is the difference?\n\nWhat is the difference between playing the right notes and giving a great performance?\n\nImagine a piece played by a computer, with every note perfectly even and every beat exactly the same length. Now imagine a real musician playing the same piece. The notes are the same, but something changes.\n\n## What a human adds\n\n- Tempo: small slowing and speeding up that shapes the phrase\n- Dynamics: getting louder and softer\n- Character: a sound that matches the emotion of the music\n- A story: a reason for every phrase\n\n## Listen and compare\n\nFind a recording of a piece you love and a computer (MIDI) version of the same piece. Ask yourself:\n\n- Does it sound expressive? Does it sound human?\n- Did the tempo stay perfectly steady?\n- Where did the musicians get louder or softer?\n- Which version tells a stronger story?"
+        },
+        {
+          "id": "midi_v",
+          "type": "video",
+          "title": "Listen: Clair de Lune, MIDI version",
+          "url": "https://www.youtube.com/watch?v=uEk-UpWeEY4",
+          "body": "This is a piano MIDI visualization of Debussy’s Clair de Lune, with every note played by a computer.\n\nListen first, then ask: Does it sound expressive? Does it sound human?"
+        },
+        {
+          "id": "human_v",
+          "type": "video",
+          "title": "Listen: Clair de Lune, a human performance",
+          "url": "https://www.youtube.com/watch?v=-ip64cG7gK4",
+          "body": "Now listen to pianist Angela Hewitt play the same piece.\n\nCompare it with the MIDI version:\n\n- Did the tempo stay perfectly steady?\n- Where did she get louder or softer?\n- Which version tells a stronger story?"
         },
         {
           "id": "emotion",
@@ -802,11 +1495,25 @@
           "body": "## The hardest part\n\nWhat is the hardest part of performing? Many musicians say it is one of these two things.\n\n## 1. Containing nervousness\n\nIt is hard not to let nerves change your playing. Examples: memory slips, sweaty hands, rushing, missed notes.\n\n## 2. Fear of being judged\n\nIt is natural to worry about not playing to your full potential. Examples: low confidence before you start, posture and dynamics changing, playing worse than normal.\n\n## The facts\n\n- Nobody is judging you. Your classmates will be supportive and proud of you, and teachers love to see your growth even when it is not perfect.\n- Your mistakes are not as bad as you think. When you perform you are hyper-aware of everything, so what feels like a massive mistake probably went unnoticed by the audience.\n\n## Ask yourself\n\nWould you judge your peers? What do you think about while you perform?"
         },
         {
+          "id": "anx_v",
+          "type": "video",
+          "title": "Watch: 4 tips for performance anxiety",
+          "url": "https://www.youtube.com/watch?v=sk8J8hQjbV4",
+          "body": "A short video with four practical tips for dealing with stage fright and performance nerves.\n\nPick one tip to try before your next performance."
+        },
+        {
           "id": "prep",
           "type": "text",
           "title": "How to prepare",
           "url": "",
           "body": "## Performing does not magically get easier\n\nThe best way to feel ready is to prepare well.\n\n- Slow down fast or hard passages\n- Zoom in on the spots you struggle with and practice them on their own\n- Perform for family, friends or even stuffed animals\n- Do not cram your practice at the last minute\n\n## Right before you play\n\n- Breathe and let your heart rate come down\n- Take a few seconds to set up your instrument properly\n- Make sure you are 100% ready before you start\n\n## A checklist\n\n- Do I know the hardest spots?\n- Have I played the whole piece from start to finish at least a few times?\n- Have I tried performing it for someone?"
+        },
+        {
+          "id": "practice_v",
+          "type": "video",
+          "title": "Watch: how to practice any instrument",
+          "url": "https://www.youtube.com/watch?v=zybVL6npECQ",
+          "body": "Five tips for efficient practice that work on any instrument, starting with slowing down and using a metronome.\n\nAfter watching, write down one practice habit to change this week."
         },
         {
           "id": "stage",
@@ -877,8 +1584,8 @@
     {
       "id": "culture",
       "title": "Music and Culture",
-      "order": 6,
       "desc": "How music reflects the people, traditions and cultures that create it.",
+      "order": 9,
       "lessons": [
         {
           "id": "whyculture",
@@ -895,11 +1602,46 @@
           "body": "## African drumming traditions\n\nMany African musical traditions emphasize rhythm, call and response, improvisation and community participation. Common instruments include the djembe and the talking drum.\n\nWhen you listen, ask: How is rhythm used differently here? Does everyone have the same role?\n\n## Indian classical music\n\nIndian classical music often uses:\n\n- Ragas: melodic frameworks\n- Talas: rhythmic cycles\n- Improvisation\n\nCommon instruments are the sitar and the tabla.\n\nWhen you listen to a sitar performance, ask: How is this different from Western classical music?"
         },
         {
-          "id": "worldtwo",
+          "id": "africa_v",
+          "type": "video",
+          "title": "Watch: West African drumming",
+          "url": "https://www.youtube.com/watch?v=dPovusIWkaM",
+          "body": "VOLTA, the West African music and dance ensemble at Stony Brook University, performs music from southern Togo, Ghana and Benin on authentic instruments.\n\nAsk yourself: How is rhythm used differently here? Does everyone have the same role? Listen for call and response."
+        },
+        {
+          "id": "india_v",
+          "type": "video",
+          "title": "Listen: Ravi Shankar, sitar and tabla",
+          "url": "https://www.youtube.com/watch?v=p-ijCe1xRWQ",
+          "body": "Pandit Ravi Shankar plays Raga Yaman Kalyan on the sitar, with Ustad Alla Rakha on tabla, recorded in London in 1974.\n\nListen for the improvisation and how the tabla keeps a rhythmic cycle (tala). How is this different from Western classical music?"
+        },
+        {
+          "id": "latin",
           "type": "text",
-          "title": "Latin American and East Asian music",
+          "title": "Latin American music",
           "url": "",
-          "body": "## Latin American music\n\nMusic from Latin America often combines European influences, Indigenous traditions and African rhythms. Examples you may know include salsa, mariachi and tango.\n\nWhen you listen, ask: Which instruments stand out? What makes the rhythm feel different?\n\n## East Asian music\n\nExamples include traditional Chinese, Japanese and Korean music. Common traditional instruments are the erhu, the guzheng and the koto. These pieces often emphasize tone color, nature and reflection.\n\nWhen you listen, ask: What images or feelings does the sound bring to mind?"
+          "body": "## Many roots\n\nMusic from Latin America often combines European influences, Indigenous traditions and African rhythms. Examples you may know include salsa, mariachi and tango.\n\nWhen you listen, ask: Which instruments stand out? What makes the rhythm feel different?"
+        },
+        {
+          "id": "mariachi_v",
+          "type": "video",
+          "title": "Watch: mariachi",
+          "url": "https://www.youtube.com/watch?v=hEzIJ3JrJjc",
+          "body": "The Texas Woman’s University Mariachi plays live at a Denton symphony showcase.\n\nListen for the violins, trumpets and guitars, and for the strong, lively rhythms."
+        },
+        {
+          "id": "easia",
+          "type": "text",
+          "title": "East Asian music",
+          "url": "",
+          "body": "## Tone color and nature\n\nExamples include traditional Chinese, Japanese and Korean music. Common traditional instruments are the erhu, the guzheng and the koto. These pieces often emphasize tone color, nature and reflection.\n\nWhen you listen, ask: What images or feelings does the sound bring to mind?"
+        },
+        {
+          "id": "koto_v",
+          "type": "video",
+          "title": "Watch: the koto",
+          "url": "https://www.youtube.com/watch?v=MpQ8bXZdeCQ",
+          "body": "Satsuki Odamura has played the koto, a traditional Japanese string instrument related to the Chinese guzheng, since she was nine years old. In this short film she shows how the instrument is played.\n\nWatch for how the strings are plucked and how the player changes the sound."
         },
         {
           "id": "folkjazz",
@@ -907,6 +1649,20 @@
           "title": "Folk music and jazz",
           "url": "",
           "body": "## Folk music\n\nFolk music is passed down through generations, so it reflects local traditions and tells stories. You may have heard American, Irish or Appalachian folk music before.\n\nWhy do you think people preserve folk music?\n\n## Jazz\n\nJazz began in the early 1900s in New Orleans. It combines influences from African American musical traditions, blues, ragtime, spirituals and European musical styles.\n\nDefining characteristics:\n\n- Improvisation\n- Swing rhythm\n- Syncopation (accenting the off-beats)\n- Individual expression\n\nMusicians you may recognize: Louis Armstrong, Duke Ellington and Ella Fitzgerald."
+        },
+        {
+          "id": "folk_v",
+          "type": "video",
+          "title": "Watch: African fiddle and banjo echo in Appalachia",
+          "url": "https://www.youtube.com/watch?v=8TNUwDirznc",
+          "body": "A Library of Congress concert with demonstrations from African and Appalachian musicians, showing how the traditions of both shaped American folk music.\n\nListen for what the instruments have in common."
+        },
+        {
+          "id": "jazz_v",
+          "type": "video",
+          "title": "Listen: Ella Fitzgerald with the Duke Ellington Orchestra",
+          "url": "https://www.youtube.com/watch?v=A9wPYhAouDw",
+          "body": "Singer Ella Fitzgerald performs live with the Duke Ellington Orchestra.\n\nListen for the swing rhythm, the way the band answers her, and the improvisation."
         },
         {
           "id": "identity",
