@@ -1,7 +1,7 @@
 
 const $=s=>document.querySelector(s),E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const rid=()=>Math.random().toString(36).slice(2,8),nq=()=>({q:"",o:["","","",""],a:0}),setP=(o,p,v)=>{const k=p.split("."),l=k.pop();k.reduce((x,y)=>x[y],o)[l]=v};
-let store=false,courses=null,settings={},done={},quiz={},wr={},who="";const KEY="sbs-progress";
+let store=false,courses=null,settings={},done={},quiz={},wr={},who="",whoEm="";const KEY="sbs-progress";
 const SHELL=`<header><a class="brand" href="#home">Side by Side</a><span id="who"></span></header>
 <main id="app"><p class="mut">Loading…</p></main>
 <footer>Created by Side by Side Arts. <a href="https://sidebysidemusic.org" target="_blank" rel="noopener">sidebysidemusic.org</a></footer>
@@ -44,11 +44,11 @@ function quizV(c,l,i){
 const mailTo=()=>settings.formKey||settings.email||"",mailOn=l=>!!mailTo()&&l.email!==false;
 function writeV(c,l,i){
   const s=wr[l.id]||{},r=s.res,ok=done[l.id]!=null,min=l.minWords??10;
-  const priv=`<p class="small mut">Please do not share your last name, address, phone number or other private information. ${mailOn(l)?"When you finish, your answer is emailed to the Side by Side teachers.":"Your answer is checked on this device and is not saved."}</p>`;
+  const priv=`<p class="small mut">Please do not share your last name, address, phone number or other private information. ${mailOn(l)?"When you finish, your answer is emailed to the Side by Side teachers, who will review it and give feedback.":"Your answer is checked on this device and is not saved."}</p>`;
   let res="";
   if(r&&r.pass){
-    const body=encodeURIComponent(`Student: ${who||"(no name given)"}\nCourse: ${c.title}\nLesson: ${l.title}\n\n${(s.text||"").slice(0,1500)}`),sub=encodeURIComponent(`Side by Side answer: ${c.title} / ${l.title}`);
-    res=`<div class="box win">${NOTE}<span><b>Nice work!</b> This lesson is complete.${r.mail==="ok"?" Your answer was sent to the Side by Side teachers.":""}</span></div>`
+    const body=encodeURIComponent(`Student: ${who||"(no name given)"}\nEmail: ${whoEm||"(none)"}\nCourse: ${c.title}\nLesson: ${l.title}\n\n${(s.text||"").slice(0,1500)}`),sub=encodeURIComponent(`Side by Side answer: ${c.title} / ${l.title}`);
+    res=`<div class="box win">${NOTE}<span><b>Nice work!</b> This lesson is complete.${r.mail==="ok"?" Your answer was sent. Side by Side teachers will review it and give you feedback.":""}</span></div>`
       +(r.mail==="sending"?'<p class="small mut">Sending your answer…</p>':"")
       +(r.mail==="fail"?`<p class="small">We couldn’t send your answer automatically. ${settings.email?`<a class="btn ghost sm" href="mailto:${E(settings.email)}?subject=${sub}&body=${body}">Email it yourself</a>`:"Ask your teacher for help."}</p>`:"");
   }else if(r)res=`<div class="note">${E(r.why)}</div>`;
@@ -56,7 +56,7 @@ function writeV(c,l,i){
   if(ok&&!r)return body+'<div class="box win">'+NOTE+'<span><b>You already finished this lesson.</b> Answers are not saved on this device.</span></div>';
   return body+`<div class="wr"><label for="ans">Your answer</label><textarea id="ans" rows="7" maxlength="2000" ${r&&r.pass?"disabled":""}>${E(s.text||"")}</textarea>`
     +`<p class="small mut">Write at least ${min} words.</p>`
-    +(mailOn(l)&&!(r&&r.pass)?`<label for="nm">Your first name (optional)</label><input id="nm" type="text" maxlength="40" value="${E(who)}" autocomplete="off">`:"")
+    +(mailOn(l)&&!(r&&r.pass)?`<label for="nm">Your first name (optional)</label><input id="nm" type="text" maxlength="40" value="${E(who)}" autocomplete="given-name"><label for="em">Your email, so teachers can reply with feedback (optional)</label><input id="em" type="email" maxlength="100" value="${E(whoEm)}" autocomplete="email"><p class="small mut">Not sure which email to use? Ask a parent or guardian.</p>`:"")
     +priv+res
     +(r&&r.pass?"":`<button class="btn" data-a="submit" data-c="${c.id}" data-i="${i}">Submit answer</button>`)+"</div>";
 }
@@ -64,7 +64,7 @@ async function sendAnswer(c,l,text,hits){
   const to=mailTo();if(!/^[\w.+@-]+$/.test(to))return false;
   try{
     const r=await fetch("https://formsubmit.co/ajax/"+to,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
-      body:JSON.stringify({_subject:`Side by Side answer: ${c.title} / ${l.title}`,_template:"table",_captcha:"false",Student:who||"(no name given)",Course:c.title,Lesson:l.title,Question:l.body,Answer:text,"Keywords matched":hits+" of "+(l.keywords||[]).length})});
+      body:JSON.stringify({_subject:`Side by Side answer: ${c.title} / ${l.title}`,_template:"table",_captcha:"false",Student:who||"(no name given)",email:whoEm||undefined,Course:c.title,Lesson:l.title,Question:l.body,Answer:text,"Keywords matched":hits+" of "+(l.keywords||[]).length})});
     const j=await r.json();return r.ok&&String(j.success)==="true";
   }catch{return false}
 }
@@ -92,7 +92,8 @@ A.grade=d=>{const c=courses.find(x=>x.id===d.c),l=c.lessons[+d.i],ans=l.qs.map((
   const score=Math.round(100*ans.filter((a,qi)=>a===l.qs[qi].a).length/l.qs.length);quiz[l.id]={res:{score,ans}};if(score>=70)mark(l.id,score);render()};
 A.submit=d=>{
   const c=courses.find(x=>x.id===d.c),l=c.lessons[+d.i],ta=$("#ans"),nm=$("#nm");if(!ta)return;
-  const text=ta.value.trim();if(nm)who=nm.value.trim().slice(0,40);
+  const text=ta.value.trim(),em=$("#em");if(nm)who=nm.value.trim().slice(0,40);if(em)whoEm=em.value.trim().slice(0,100);
+  if(whoEm&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(whoEm)){wr[l.id]={text,res:{pass:false,why:"That email address doesn’t look right. Check it, or leave it blank."}};render();return}
   const words=text.split(/\s+/).filter(Boolean).length,min=l.minWords??10,low=text.toLowerCase();
   const kws=l.keywords||[],hits=kws.filter(k=>low.includes(String(k).toLowerCase())).length,need=Math.min(l.need??1,kws.length);
   let why="";

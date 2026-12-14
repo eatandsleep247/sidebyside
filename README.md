@@ -61,10 +61,10 @@ A written answer passes when it has enough words and enough keywords. A passing 
 At the top of courses.json there is a settings block:
 
 ```json
-"settings": { "email": "arts.sidebyside@gmail.com", "formKey": "" }
+"settings": { "email": "arts.sidebyside@gmail.com", "formKey": "your-formsubmit-key" }
 ```
 
-When a learner passes a write lesson, their answer (plus an optional first name) is sent to that address through FormSubmit, a free form-to-email service. GitHub Pages cannot send email by itself, so this is how it works without a server.
+When a learner passes a write lesson, their answer (plus an optional first name and an optional email address for replies) is sent to your inbox through FormSubmit, and the page tells them Side by Side teachers will review it and give feedback, a free form-to-email service. GitHub Pages cannot send email by itself, so this is how it works without a server.
 
 One-time setup:
 
@@ -80,6 +80,10 @@ To turn emailing off completely, set both "email" and "formKey" to "". Write les
 If sending fails (for example, the learner is offline), the lesson still completes and the learner sees a button that opens an email in their own mail app with the answer filled in.
 
 FormSubmit’s free service has no guaranteed delivery, so check your spam folder and test it before sharing the site widely.
+
+## Replying to students
+
+Learners can type an optional email address under their name. It is sent along with the answer, and because FormSubmit treats a field called email as the reply address, you can reply straight from your inbox. The name and email stay filled in for the learner’s other write lessons until they close or reload the page. They are not saved on the device.
 
 ## Privacy
 
