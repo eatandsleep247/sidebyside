@@ -46,3 +46,4 @@ details.ed{background:#fff;border:3px solid #000;box-shadow:4px 4px 0 #000;paddi
 .note{background:var(--y);border:3px solid #000;padding:.5rem .8rem;font-weight:bold;font-size:.9rem}
 footer{border-top:4px solid #000;background:var(--b);padding:1rem 1.2rem;text-align:center;font-weight:bold;font-size:.9rem}
 #toast{position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--r);color:#fff;padding:.6rem 1rem;font-weight:bold;font-size:.9rem}
+.wr{margin:1.2rem 5px}.wr label{display:block;font-weight:bold;margin:1rem 0 .1rem}.wr textarea{min-height:9rem;resize:vertical}.wr .btn{margin-top:1rem}.wr .note,.wr .box{margin:1rem 0}

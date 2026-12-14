@@ -1,4 +1,8 @@
 {
+  "settings": {
+    "email": "arts.sidebyside@gmail.com",
+    "formKey": ""
+  },
   "courses": [
     {
       "id": "reading",
@@ -19,6 +23,13 @@
           "title": "Watch: how to read music",
           "url": "https://www.youtube.com/watch?v=JFaKNR7eeJk",
           "body": "A beginner’s guide to reading notes on the lines and spaces of the treble and bass clefs, including ledger lines.\n\nPause the video and name each note before the teacher does."
+        },
+        {
+          "id": "craft_staff",
+          "type": "craft",
+          "title": "Hands-on: build a giant staff",
+          "url": "",
+          "body": "## What you need\n\n- Masking tape, yarn or string (five long strips)\n- 10 coins, buttons or small pieces of paper\n- Paper and a pencil\n\n## Steps\n\n- Lay the five strips on a table or floor, parallel to each other and about a thumb’s width apart. This is your staff.\n- Draw a treble clef on a piece of paper and place it at the left end.\n- Count the lines and spaces from the bottom. Say their names: lines E G B D F, spaces F A C E.\n- Put a coin on the bottom line. That note is E. Move it up one space. What note is it now?\n- Spell words with your coins, placing one note for each letter: FACE, BAG, CAB, BEAD, DEAF.\n- Challenge: have a friend spell a secret word on the staff while you read the notes and guess the word.\n- Bonus: make a bass clef staff and find G B D F A on the lines.\n\n## What to notice\n\nYou can find any note by counting up from the bottom line or space. Practice until you can name each note without counting."
         },
         {
           "id": "staffquiz",
@@ -127,6 +138,13 @@
           "body": "An introduction to counting rhythms that include whole, half, quarter and eighth notes and their rests.\n\nCount aloud along with the examples and keep the beat going through the rests."
         },
         {
+          "id": "craft_rhythm",
+          "type": "craft",
+          "title": "Hands-on: rhythm cards and a shaker",
+          "url": "",
+          "body": "## What you need\n\n- 12 index cards or paper squares and a marker\n- A small container (a jar or a plastic bottle) with a handful of rice or dried beans\n- Tape\n\n## Steps\n\n- Make your shaker: put the rice or beans in the container, close the lid tightly and tape it shut.\n- Make your cards. Draw one note or rest on each card: 1 whole note (4 beats), 2 half notes (2 beats each), 4 quarter notes (1 beat each), 2 pairs of eighth notes (half a beat each) and 2 quarter rests (1 beat of silence).\n- Lay four cards in a row so that the beats add up to exactly 4. For example: half note, quarter note, quarter note.\n- Count 1, 2, 3, 4 out loud at a steady speed and play the rhythm on your shaker. Stay silent on the rests.\n- Make a new row and try again. How many different rows can you make that add up to 4?\n- Swap rows with a friend and play each other’s rhythms.\n\n## What to notice\n\nDifferent cards can add up to the same total. The beat stays steady even when the notes change."
+        },
+        {
           "id": "meter",
           "type": "text",
           "title": "Beats, bars and time signatures",
@@ -139,6 +157,25 @@
           "title": "Watch: time signatures, bars and barlines",
           "url": "https://www.youtube.com/watch?v=mlZVQbFW0JA",
           "body": "A lesson from the Royal Irish Academy of Music on basic time signatures (4/4, 3/4 and 2/4) and their relationship to bars, bar lines and counting.\n\nTry counting each example out loud."
+        },
+        {
+          "id": "write_meter",
+          "type": "write",
+          "title": "Write: time signatures",
+          "url": "",
+          "body": "In your own words, explain what the two numbers in a time signature tell you. Use an example such as 4/4 or 3/4.",
+          "minWords": 12,
+          "keywords": [
+            "beat",
+            "bar",
+            "measure",
+            "top",
+            "bottom",
+            "quarter",
+            "count"
+          ],
+          "need": 2,
+          "hint": "Think about what the top number counts and what the bottom number names."
         },
         {
           "id": "ratequiz",
@@ -229,6 +266,34 @@
           "title": "Watch: dynamic markings",
           "url": "https://www.youtube.com/watch?v=bZfhbLaw-HM",
           "body": "Professor Sharp explains the dynamic markings, from piano and forte to mezzo piano, mezzo forte and beyond.\n\nWhich dynamic would you use for a lullaby? For a battle scene?"
+        },
+        {
+          "id": "craft_dial",
+          "type": "craft",
+          "title": "Hands-on: make a dynamics dial",
+          "url": "",
+          "body": "## What you need\n\n- A paper plate and a marker\n- A clothespin\n- Your instrument, your voice, or your hands for clapping\n\n## Steps\n\n- Write the dynamics around the edge of the plate in order from softest to loudest: pp, p, mp, mf, f, ff.\n- Clip the clothespin on one of the markings. This is the volume the group must play.\n- Choose a short tune or a steady clapping beat. One person is the conductor and moves the clothespin while everyone else plays at the dynamic it shows.\n- Try a crescendo by moving the clothespin slowly from pp to ff, and a diminuendo by moving it back.\n- Now try a surprise like Haydn: stay on p for a while, then suddenly jump to ff.\n\n## What to notice\n\nSoft does not mean slow, and loud does not mean fast. Controlling the volume takes careful listening."
+        },
+        {
+          "id": "write_dyn",
+          "type": "write",
+          "title": "Write: loud and soft",
+          "url": "",
+          "body": "Think of a song or piece of music you know well. Describe where it gets loud and where it gets soft. Use at least two dynamic words, such as forte, piano, crescendo or diminuendo (or loud, soft, quiet).",
+          "minWords": 15,
+          "keywords": [
+            "forte",
+            "piano",
+            "crescendo",
+            "diminuendo",
+            "pianissimo",
+            "fortissimo",
+            "loud",
+            "soft",
+            "quiet"
+          ],
+          "need": 2,
+          "hint": "Try describing a loud part and a soft part, and use dynamic words from this course."
         },
         {
           "id": "tempo",
@@ -446,6 +511,13 @@
           ]
         },
         {
+          "id": "craft_keyboard",
+          "type": "craft",
+          "title": "Hands-on: paper keyboard",
+          "url": "",
+          "body": "## What you need\n\n- A long strip of paper (or masking tape on a table)\n- A black marker\n- A small object like a coin or button\n\n## Steps\n\n- Draw 14 white keys side by side. Then draw black keys on top in groups of two and three, like a real piano. Label the white keys C D E F G A B C D E F G A B.\n- Find the half steps. A half step is the very next key, black or white. E to F and B to C are half steps because there is no black key between them.\n- A whole step skips one key. C to D is a whole step because C♯ is in between.\n- Put your coin on C and move it up the major scale pattern: whole, whole, half, whole, whole, whole, half. Say each step out loud. Where do you land?\n- Now start on G and follow the same pattern. Which black key do you need? (That is why G major has an F♯.)\n- Start on A and follow the natural minor pattern: whole, half, whole, whole, half, whole, whole.\n\n## What to notice\n\nThe black keys appear exactly where the pattern needs them."
+        },
+        {
           "id": "keys",
           "type": "text",
           "title": "Major and minor scales",
@@ -458,6 +530,25 @@
           "title": "Watch: the natural minor scale",
           "url": "https://www.youtube.com/watch?v=qyPDwery43o",
           "body": "This video builds the natural minor scale from the whole-step and half-step pattern and also introduces relative keys.\n\nCompare it with the major scale pattern from this course. Where does the first half step fall in each one?"
+        },
+        {
+          "id": "write_scales",
+          "type": "write",
+          "title": "Write: major and minor",
+          "url": "",
+          "body": "Explain how a major scale and a minor scale are different. Use the words whole step and half step in your answer.",
+          "minWords": 15,
+          "keywords": [
+            "whole",
+            "half",
+            "major",
+            "minor",
+            "pattern",
+            "happy",
+            "sad"
+          ],
+          "need": 3,
+          "hint": "Describe the pattern of whole steps and half steps for each scale, and how each one sounds."
         },
         {
           "id": "keyquiz",
@@ -526,6 +617,33 @@
               "a": 1
             }
           ]
+        },
+        {
+          "id": "craft_glass",
+          "type": "craft",
+          "title": "Hands-on: water glass scale",
+          "url": "",
+          "body": "## What you need\n\n- 8 matching glass jars or glasses (ask an adult first)\n- Water\n- A spoon or pencil to tap with\n- Optional: a few drops of food coloring and a free tuner app\n\n## Steps\n\n- Line up the jars. Pour a different amount of water into each one.\n- Tap each jar gently on the side with your spoon and listen. Which sounds higher, the jar with more water or less water?\n- Adjust the water until the jars sound like a scale going up, like do re mi fa sol la ti do.\n- Challenge: use the pattern whole, whole, half, whole, whole, whole, half. The jars with half steps between them should sound closer together than the others.\n- Try to play a simple tune, like Twinkle, Twinkle, Little Star.\n\n## Be safe\n\nUse sturdy jars, tap gently and wipe up any spills. Ask an adult to help.\n\n## What to notice\n\nThe amount of water changes how the jar vibrates, and that changes the pitch."
+        },
+        {
+          "id": "write_glass",
+          "type": "write",
+          "title": "Write: what did you notice?",
+          "url": "",
+          "body": "What did you notice about the water level and the pitch? Explain what happened when you added or removed water.",
+          "minWords": 12,
+          "keywords": [
+            "more water",
+            "less water",
+            "higher",
+            "lower",
+            "pitch",
+            "sound",
+            "tap",
+            "vibrat"
+          ],
+          "need": 2,
+          "hint": "Say what happened to the sound when you had more water and when you had less."
         }
       ]
     },
@@ -543,6 +661,13 @@
           "body": "## An orchestra has four families\n\nA symphony orchestra usually has about 70 to 100 players, grouped into four families by how they make sound.\n\n- Strings: violin, viola, cello, double bass and harp. The sound comes from vibrating strings, played with a bow or plucked.\n- Woodwinds: flute, piccolo, oboe, clarinet and bassoon. The sound comes from air across an edge or through a reed.\n- Brass: trumpet, French horn, trombone and tuba. The player buzzes their lips into a mouthpiece.\n- Percussion: timpani, snare drum, bass drum, cymbals, xylophone and more. The sound comes from hitting, shaking or scraping.\n\nThe piano, celesta and organ are keyboard instruments that sometimes join in.\n\n## Why so many?\n\nEach instrument has its own tone color, also called timbre. Composers mix them like paints. Remember Peter and the Wolf: the flute is the bird and the French horn is the wolf."
         },
         {
+          "id": "craft_pipes",
+          "type": "craft",
+          "title": "Hands-on: straw pan pipes",
+          "url": "",
+          "body": "## What you need\n\n- 8 drinking straws (not the bendy kind)\n- Tape and a ruler\n- Scissors (ask an adult)\n- A little modeling clay or tape to seal the bottoms\n\n## Steps\n\n- Ask an adult to help you cut the straws so each one is a little shorter than the last. Use the ruler to make the steps even.\n- Seal the bottom end of each straw with a small piece of tape or clay.\n- Tape the straws side by side from longest to shortest.\n- Hold the pipes to your bottom lip and blow gently across the top, like blowing across a bottle.\n- Listen to the pitches. Which straws sound lowest? Which sound highest?\n- Try to play a simple tune.\n\n## What to notice\n\nShorter pipes make higher sounds. That is why the piccolo is small and the bassoon is long."
+        },
+        {
           "id": "britten_v",
           "type": "video",
           "title": "Watch: The Young Person’s Guide to the Orchestra",
@@ -557,11 +682,48 @@
           "body": "## The layout\n\nOrchestras sit in a fan shape facing the conductor, with instruments grouped by family.\n\n- The strings sit closest to the conductor, at the front\n- The woodwinds sit in the middle\n- The brass sit behind the woodwinds\n- The percussion sit at the back, including the timpani\n\nThe exact seating can vary from orchestra to orchestra.\n\n## Sections and leaders\n\nEach family is divided into sections, such as the first violins, second violins, violas, cellos and basses. The first player in each section is the principal.\n\nThe principal first violinist is the concertmaster, the leader of the strings. Before a concert, the concertmaster helps the orchestra tune, usually to an A played by the oboe.\n\n## Think about it\n\nWhy do you think the loudest instruments sit at the back?"
         },
         {
+          "id": "craft_seating",
+          "type": "craft",
+          "title": "Hands-on: orchestra seating chart",
+          "url": "",
+          "body": "## What you need\n\n- A big sheet of paper\n- Sticky notes in four colors (one color for each family)\n- A pen\n\n## Steps\n\n- Draw a star at the bottom center of the paper for the conductor.\n- Write one instrument on each sticky note: strings (violin, viola, cello, double bass, harp), woodwinds (flute, oboe, clarinet, bassoon), brass (trumpet, French horn, trombone, tuba) and percussion (timpani and more).\n- Place the notes in a fan shape facing the conductor: strings at the front, woodwinds in the middle, brass behind them and percussion at the back.\n- Mark the concertmaster, the leader of the strings, with a star.\n- Look up a photo of a real orchestra. How is yours the same? What is different?\n\n## What to notice\n\nEach family sits together, and the instruments that make the biggest sounds sit furthest back."
+        },
+        {
           "id": "strings",
           "type": "text",
           "title": "The string family up close",
           "url": "",
           "body": "## Four bowed instruments\n\nThe main string instruments, from highest to lowest, are the violin, viola, cello and double bass. They look alike but get bigger and lower.\n\n## How they are tuned\n\nViolins, violas and cellos are tuned in fifths. Double basses are tuned in fourths.\n\n- Violin: G, D, A, E\n- Viola: C, G, D, A (a fifth lower than the violin)\n- Cello: C, G, D, A (an octave lower than the viola)\n- Double bass: E, A, D, G\n\n## Ways to play\n\n- Arco: with the bow\n- Pizzicato: plucked with the fingers\n- Tremolo: very fast repeated bow strokes\n- Vibrato: a small wobble in the pitch from the left hand that warms the sound\n\n## Clefs\n\nViolins read treble clef. Violas read alto clef. Cellos mostly read bass clef. Double basses sound an octave lower than written."
+        },
+        {
+          "id": "craft_rubber",
+          "type": "craft",
+          "title": "Hands-on: shoebox string instrument",
+          "url": "",
+          "body": "## What you need\n\n- A sturdy shoebox (or a tissue box)\n- 4 rubber bands of different thicknesses\n- A pencil or craft stick for a bridge\n- Tape\n\n## Steps\n\n- Stretch the rubber bands around the box so they run across the opening, side by side, but not touching.\n- Slide the pencil under the bands at one end to lift them off the box. This is your bridge.\n- Gently pluck each band. Which sounds highest? Which sounds lowest?\n- Press down on one band at the halfway point and pluck the shorter part. What happens to the pitch?\n- Pull a band tighter (carefully) and pluck it again. Does the pitch go up or down?\n\n## Be safe\n\nRubber bands can snap. Keep them away from your face, do not stretch them too far, and pluck gently. Ask an adult to help.\n\n## What to notice\n\nThinner, shorter and tighter strings sound higher. That is why violins are small and double basses are huge."
+        },
+        {
+          "id": "write_rubber",
+          "type": "write",
+          "title": "Write: what changed the pitch?",
+          "url": "",
+          "body": "Explain what happened to the sound when you changed the band. What made the pitch higher and what made it lower?",
+          "minWords": 12,
+          "keywords": [
+            "higher",
+            "lower",
+            "tighter",
+            "shorter",
+            "thinner",
+            "thicker",
+            "pitch",
+            "loose",
+            "tight",
+            "longer",
+            "vibrat"
+          ],
+          "need": 2,
+          "hint": "Tell what happened when the band was shorter or tighter, and what happened when it was longer or looser."
         },
         {
           "id": "orchquiz",
@@ -648,6 +810,37 @@
               "a": 0
             }
           ]
+        },
+        {
+          "id": "write_family",
+          "type": "write",
+          "title": "Write: join the orchestra",
+          "url": "",
+          "body": "If you could join the orchestra on any instrument, which would you choose and why? Name its family.",
+          "minWords": 12,
+          "keywords": [
+            "strings",
+            "woodwind",
+            "brass",
+            "percussion",
+            "violin",
+            "viola",
+            "cello",
+            "bass",
+            "harp",
+            "flute",
+            "oboe",
+            "clarinet",
+            "bassoon",
+            "trumpet",
+            "horn",
+            "trombone",
+            "tuba",
+            "timpani",
+            "drum"
+          ],
+          "need": 2,
+          "hint": "Name your instrument, say which family it belongs to, and explain why you like it."
         }
       ]
     },
@@ -782,6 +975,39 @@
           "title": "Your turn: write a melody",
           "url": "",
           "body": "## Make something\n\nSing or play a short melody of your own. It can be happy, sad, or anything in between. You do not need to write it down.\n\n## A few tips\n\n- Start and end on your home note (the first note of your scale)\n- Move mostly by step, with a jump here and there for surprise\n- Try an upper or lower neighbor tone somewhere\n- End with a cadence. Does your ending feel finished, or like a question?\n\n## Share it\n\nPlay your melody for a friend, a teacher or your family. Ask them what emotion they heard."
+        },
+        {
+          "id": "craft_score",
+          "type": "craft",
+          "title": "Hands-on: draw your own graphical score",
+          "url": "",
+          "body": "## What you need\n\n- Black or dark paper\n- Colored paper strips, crayons or chalk\n- A glue stick or tape (optional)\n\n## Steps\n\n- Decide how your score works: left to right is time, and up and down is pitch (high notes at the top).\n- Make short notes with short strips and long notes with long strips. Use a different color for each instrument or voice.\n- Draw a melody that moves by step, then add a big leap. Add a quiet part and a loud part (try bigger shapes for louder).\n- Play or hum your score from left to right.\n- Swap scores with a friend and perform each other’s music.\n- Compare your score with the animated scores you watched in this course.\n\n## What to notice\n\nComposers choose how to write music down. Your score is a new kind of notation!"
+        },
+        {
+          "id": "write_melody",
+          "type": "write",
+          "title": "Write: describe your melody",
+          "url": "",
+          "body": "Describe the melody you made or imagined. Was it happy, sad or something else? Which notes or ideas did you use, and how did it end?",
+          "minWords": 15,
+          "keywords": [
+            "melody",
+            "step",
+            "note",
+            "cadence",
+            "ended",
+            "end",
+            "happy",
+            "sad",
+            "major",
+            "minor",
+            "high",
+            "low",
+            "slow",
+            "fast"
+          ],
+          "need": 3,
+          "hint": "Describe the mood, the notes or shapes you used, and how your melody ended."
         }
       ]
     },
@@ -869,6 +1095,13 @@
           "body": "Pianist Krystian Zimerman and conductor Seiji Ozawa perform the first movement of Rachmaninoff’s Piano Concerto No. 2 with the Boston Symphony Orchestra.\n\nListen for:\n\n- The slow, growing piano chords at the start\n- The big sweeping melodies that feel like a film score\n- How the piano and orchestra take turns leading"
         },
         {
+          "id": "craft_card",
+          "type": "craft",
+          "title": "Hands-on: composer card and timeline",
+          "url": "",
+          "body": "## What you need\n\n- Index cards or paper\n- Pencils and markers\n- String or yarn and clothespins (or tape)\n\n## Steps\n\n- Choose one composer from this course.\n- Make a trading card: write the composer’s name, birth and death years, country and two famous pieces. Add one fun fact. Draw a portrait or a symbol of their music.\n- Stretch the string across a wall or a table to make a timeline.\n- Clip your card to the string in the right place, from earliest to latest. Add cards for other composers if you can.\n- Label the eras: Baroque, Classical, Romantic.\n- Listen to a piece by your composer while you look at your timeline.\n\n## What to notice\n\nComposers lived in the same time as others. Who could have met each other, and who lived long before?"
+        },
+        {
           "id": "eraquiz1",
           "type": "quiz",
           "title": "Baroque to Romantic quiz",
@@ -947,6 +1180,25 @@
               "a": 0
             }
           ]
+        },
+        {
+          "id": "write_hist1",
+          "type": "write",
+          "title": "Write: choose a composer",
+          "url": "",
+          "body": "Choose one composer from this course. Write two or three sentences about their life or music and say what you liked.",
+          "minWords": 20,
+          "keywords": [
+            "bach",
+            "handel",
+            "haydn",
+            "mozart",
+            "beethoven",
+            "tchaikovsky",
+            "rachmaninoff"
+          ],
+          "need": 1,
+          "hint": "Include the name of a composer from this course and something about their life or music."
         }
       ]
     },
@@ -969,6 +1221,13 @@
           "title": "Listen: Debussy, Clair de Lune",
           "url": "https://www.youtube.com/watch?v=-ip64cG7gK4",
           "body": "Pianist Angela Hewitt performs Debussy’s “Clair de lune” live at Koerner Hall in Toronto for the Royal Conservatory of Music.\n\nListen for:\n\n- Rippling, floating sounds, like moonlight on water\n- Soft dynamics and the gentle use of the pedal\n- How the music suggests a mood instead of telling a story"
+        },
+        {
+          "id": "craft_paint",
+          "type": "craft",
+          "title": "Hands-on: paint the music",
+          "url": "",
+          "body": "## What you need\n\n- Thick paper\n- Watercolors or markers, a brush and water\n- A device to play music\n\n## Steps\n\n- Lightly wet your paper with a wet brush.\n- Play Clair de Lune and listen with your eyes closed for a minute. What colors, shapes and moods do you imagine?\n- Paint those colors and shapes. Do not try to paint objects. Impressionist painters and composers captured impressions and feelings instead.\n- Now play the Star Wars Main Title and paint a second picture.\n- Put the two paintings side by side. How are they different?\n\n## What to notice\n\nDifferent music makes you imagine very different colors."
         },
         {
           "id": "peter_v",
@@ -1172,6 +1431,31 @@
           ]
         },
         {
+          "id": "write_hist2",
+          "type": "write",
+          "title": "Write: remember a composer",
+          "url": "",
+          "body": "Choose one composer from this course, such as Debussy, Prokofiev, John Williams, Dvořák, Florence Price, Coleridge-Taylor, Fanny Mendelssohn, Clara Schumann or Daniel Bernard Roumain. Why is their story or music worth remembering?",
+          "minWords": 20,
+          "keywords": [
+            "debussy",
+            "prokofiev",
+            "williams",
+            "dvořák",
+            "dvorak",
+            "price",
+            "coleridge",
+            "fanny",
+            "mendelssohn",
+            "clara",
+            "schumann",
+            "roumain",
+            "dbr"
+          ],
+          "need": 1,
+          "hint": "Name a composer from this course and explain why they matter."
+        },
+        {
           "id": "composer",
           "type": "text",
           "title": "If you were a composer",
@@ -1276,6 +1560,27 @@
           ]
         },
         {
+          "id": "write_ens",
+          "type": "write",
+          "title": "Write: playing together",
+          "url": "",
+          "body": "Think about a time you played or sang with other people. What does it take for a group to sound great together?",
+          "minWords": 15,
+          "keywords": [
+            "listen",
+            "together",
+            "balance",
+            "count",
+            "watch",
+            "rhythm",
+            "tempo",
+            "teamwork",
+            "practice"
+          ],
+          "need": 2,
+          "hint": "Think about the skills ensembles need, like listening, watching and counting."
+        },
+        {
           "id": "conduct1",
           "type": "text",
           "title": "What does a conductor do?",
@@ -1302,6 +1607,13 @@
           "title": "Watch: how to conduct 4/4, 3/4 and 2/4",
           "url": "https://www.youtube.com/watch?v=DdvHUJ88tao",
           "body": "Conductor Michelle Willis shows the basic beat patterns for 4/4, 3/4 and 2/4 in a free conducting course.\n\nStand up and try each pattern along with the video. Keep your motions clear and your tempo steady."
+        },
+        {
+          "id": "craft_baton",
+          "type": "craft",
+          "title": "Hands-on: make a conducting baton",
+          "url": "",
+          "body": "## What you need\n\n- A chopstick or a short wooden dowel (about 30 cm)\n- Masking tape\n- A cork or a ball of modeling clay for the handle\n- Paint or markers to decorate (optional)\n\n## Steps\n\n- Make the handle: push the thick end of the stick into the cork or clay, or wrap it with tape to make a grip.\n- Decorate your baton.\n- Stand in front of a mirror. Conduct 4/4 along with a recording of your choice. Use the pattern: down, left, right, up.\n- Practice the prep beat before you begin. It should answer: When? How fast? What style?\n- Conduct a pretend orchestra of stuffed animals, or a real one of family and friends.\n\n## Be safe\n\nNever point the baton at anyone. Hold it with the thick end in your hand, and ask an adult to help with cutting or taping.\n\n## What to notice\n\nYour beats should be clear and steady. Big, wild movements are harder to follow."
         },
         {
           "id": "conduct3",
@@ -1396,6 +1708,30 @@
           ]
         },
         {
+          "id": "write_conduct",
+          "type": "write",
+          "title": "Write: be the conductor",
+          "url": "",
+          "body": "Imagine you are the conductor. What would you do to help the orchestra start together and play with feeling? Describe what your right hand and your left hand would do.",
+          "minWords": 20,
+          "keywords": [
+            "right",
+            "left",
+            "beat",
+            "tempo",
+            "cue",
+            "prep",
+            "preparation",
+            "expression",
+            "dynamics",
+            "volume",
+            "cutoff",
+            "eye"
+          ],
+          "need": 3,
+          "hint": "Describe the job of each hand and how you would help the group start together."
+        },
+        {
           "id": "tryit",
           "type": "text",
           "title": "Conduct along",
@@ -1430,6 +1766,30 @@
           "title": "Listen: Clair de Lune, a human performance",
           "url": "https://www.youtube.com/watch?v=-ip64cG7gK4",
           "body": "Now listen to pianist Angela Hewitt play the same piece.\n\nCompare it with the MIDI version:\n\n- Did the tempo stay perfectly steady?\n- Where did she get louder or softer?\n- Which version tells a stronger story?"
+        },
+        {
+          "id": "write_human",
+          "type": "write",
+          "title": "Write: MIDI or human?",
+          "url": "",
+          "body": "What differences did you notice between the computer (MIDI) version and the human performance of Clair de Lune? Which one did you like more, and why?",
+          "minWords": 20,
+          "keywords": [
+            "tempo",
+            "louder",
+            "softer",
+            "dynamics",
+            "feeling",
+            "emotion",
+            "human",
+            "expressive",
+            "speed",
+            "pedal",
+            "mechanical",
+            "steady"
+          ],
+          "need": 2,
+          "hint": "Describe how the speed, volume or feeling was different between the two versions."
         },
         {
           "id": "emotion",
@@ -1516,11 +1876,25 @@
           "body": "Five tips for efficient practice that work on any instrument, starting with slowing down and using a metronome.\n\nAfter watching, write down one practice habit to change this week."
         },
         {
+          "id": "craft_practice",
+          "type": "craft",
+          "title": "Hands-on: practice chart and goal jar",
+          "url": "",
+          "body": "## What you need\n\n- Paper and markers\n- Stickers or dots\n- A jar and scrap paper\n\n## Steps\n\n- Draw a chart with seven columns, one for each day. Add rows for Goal, Tempo and Done.\n- Write practice ideas on small slips of paper and put them in the jar. Ideas: play slowly with a metronome, clap the rhythm first, play only bars 5 to 8, record yourself, practice standing up, play for someone.\n- Each day, draw one slip from the jar. Write your goal for the day on the chart.\n- When you finish practicing, put a sticker in the Done row.\n- At the end of the week, look at your chart. What worked best?\n\n## What to notice\n\nA small goal for each session makes practice more focused."
+        },
+        {
           "id": "stage",
           "type": "text",
           "title": "Stage presence",
           "url": "",
           "body": "## How you look matters too\n\nStage presence is how you carry yourself before, during and after you play.\n\n## Posture\n\nMake sure your posture is good. Even if you are performing online and turning your camera on is optional, your posture still affects your sound and your confidence.\n\n## Confidence\n\nIn person, it is easy to tell how someone feels as they walk on stage. If you walk up confidently with good posture, people assume you are well prepared and get a better first impression.\n\n## Try it\n\nPractice your entrance: walk in, set up, take a breath, then begin. Do it three times in a row. It will feel more natural each time."
+        },
+        {
+          "id": "craft_program",
+          "type": "craft",
+          "title": "Hands-on: design a concert program",
+          "url": "",
+          "body": "## What you need\n\n- Paper, a ruler and markers\n\n## Steps\n\n- Fold a sheet of paper in half to make a program booklet.\n- On the front, write the concert title (for example, A Concert at Home), your first name and the date.\n- Inside, list the pieces you will play, with the composers. Add one sentence about each piece.\n- Add an Intermission and a note like Please silence your phones.\n- Hand out the program to your family or friends before you perform.\n- Practice your entrance: walk in, take a breath, then begin.\n\n## What to notice\n\nMaking a program helps you feel like a performer, and a plan can make you feel less nervous."
         },
         {
           "id": "perfquiz",
@@ -1573,6 +1947,28 @@
           ]
         },
         {
+          "id": "write_perf",
+          "type": "write",
+          "title": "Write: plan your performance",
+          "url": "",
+          "body": "Write a plan for your next performance, even if it is only for family. What will you do to prepare, and how will you handle nerves?",
+          "minWords": 20,
+          "keywords": [
+            "practice",
+            "slow",
+            "breath",
+            "breathe",
+            "prepare",
+            "perform",
+            "family",
+            "calm",
+            "posture",
+            "nerves"
+          ],
+          "need": 3,
+          "hint": "Describe how you will practice and what you will do to stay calm."
+        },
+        {
           "id": "share",
           "type": "text",
           "title": "Play for each other",
@@ -1607,6 +2003,13 @@
           "title": "Watch: West African drumming",
           "url": "https://www.youtube.com/watch?v=dPovusIWkaM",
           "body": "VOLTA, the West African music and dance ensemble at Stony Brook University, performs music from southern Togo, Ghana and Benin on authentic instruments.\n\nAsk yourself: How is rhythm used differently here? Does everyone have the same role? Listen for call and response."
+        },
+        {
+          "id": "craft_drum",
+          "type": "craft",
+          "title": "Hands-on: make a drum",
+          "url": "",
+          "body": "## What you need\n\n- A round oatmeal container or large coffee can with a lid (or a clean bucket)\n- Two pencils with erasers, or wooden spoons\n- Markers or paper to decorate\n\n## Steps\n\n- Decorate your drum, then put the lid on firmly.\n- Play with your hands in the center of the drum and then near the edge. Listen to the difference: the center is lower and the edge is higher.\n- Play call and response with a friend. One person plays a short rhythm and the other echoes it exactly.\n- Take turns being the leader.\n- Make a four-beat pattern and repeat it steadily while a friend improvises over it.\n\n## What to notice\n\nMany drumming traditions are about playing together. Listening carefully is as important as playing."
         },
         {
           "id": "india_v",
@@ -1670,6 +2073,13 @@
           "title": "Music and identity",
           "url": "",
           "body": "## Music brings people together\n\nMusic can represent countries, communities, religions and generations. Think about how music helps people feel connected.\n\nYou can hear it in national anthems, protest songs, spirituals and cultural celebrations.\n\n## Inspiration\n\nDvořák, Bartók and Price all blended folk influences and traditions from their own cultures (or other cultures) into classical music. Try to listen for those influences in their music.\n\n## Today\n\nToday, artists collaborate across cultures to make music. K-pop, Latin pop and film music are a few examples. Technology allows music to spread worldwide, so think about how streaming has changed the way we hear music."
+        },
+        {
+          "id": "craft_map",
+          "type": "craft",
+          "title": "Hands-on: world music map",
+          "url": "",
+          "body": "## What you need\n\n- A big sheet of paper or a printed world map\n- Sticky notes or markers\n- String (optional)\n\n## Steps\n\n- Mark the places you have learned about: West Africa, India, Latin America, East Asia, New Orleans, Appalachia, the Czech Republic and Russia.\n- On sticky notes, write an instrument or style for each place (for example djembe, sitar, mariachi, koto, jazz, folk).\n- Add one new place by researching a tradition you do not know yet.\n- Use string to connect places that influenced each other, such as Africa and Appalachia.\n\n## What to notice\n\nMusic travels with people, and traditions mix to make new sounds."
         },
         {
           "id": "culquiz",
@@ -1761,6 +2171,35 @@
           "title": "Listening activity: name that music",
           "url": "",
           "body": "## Be a music detective\n\nPlay a short clip of music from anywhere in the world. Without looking at the title, answer these questions:\n\n- Which region or tradition does it come from?\n- Which instruments can you hear?\n- What musical characteristics stand out (rhythm, melody, improvisation, tone color)?\n\nThen check your answers. Try five clips from five different places.\n\n## Keep a listening log\n\nWrite down what you found. Over time you will start recognizing instruments and styles."
+        },
+        {
+          "id": "write_culture",
+          "type": "write",
+          "title": "Write: compare two traditions",
+          "url": "",
+          "body": "Choose two traditions from this course. Compare their instruments, their rhythms, or the reasons people make this music.",
+          "minWords": 25,
+          "keywords": [
+            "rhythm",
+            "instrument",
+            "drum",
+            "sitar",
+            "tabla",
+            "mariachi",
+            "koto",
+            "jazz",
+            "folk",
+            "african",
+            "indian",
+            "latin",
+            "asian",
+            "culture",
+            "tradition",
+            "improvis",
+            "melody"
+          ],
+          "need": 3,
+          "hint": "Name two traditions and compare their instruments, rhythms or reasons for making music."
         }
       ]
     }
