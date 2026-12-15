@@ -1,6 +1,6 @@
 # Side by Side
 
-Self-paced music lessons from Side by Side Arts. 
+Simple Self Paced Lesson Template
 
 ## Files
 
@@ -48,7 +48,7 @@ Every lesson has an id, a type and a title. The types are:
 
 A written answer passes when it has enough words and enough keywords. A passing answer marks the lesson complete. The answer itself is never stored in the learner’s browser.
 
-
+##Email setup for written answers
 One-time setup:
 
 1. Put the site online.
@@ -67,10 +67,6 @@ FormSubmit’s free service has no guaranteed delivery, so check your spam folde
 ## Replying to students
 
 Learners can type an optional email address under their name. It is sent along with the answer, and because FormSubmit treats a field called email as the reply address, you can reply straight from your inbox. The name and email stay filled in for the learner’s other write lessons until they close or reload the page. They are not saved on the device.
-
-## Privacy
-
-Written answers can come from young learners. The page reminds learners not to share last names, addresses or phone numbers. Before using email, make sure it fits your program’s rules for student data and parent permission, and consider mentioning in your program materials that answers are emailed through a third-party service.
 
 ## Sample course
 
