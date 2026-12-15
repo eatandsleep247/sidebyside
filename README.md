@@ -1,22 +1,14 @@
 # Side by Side
 
-Self-paced music lessons from Side by Side Arts. A plain static site: no build step, no framework.
+Self-paced music lessons from Side by Side Arts. 
 
 ## Files
 
 - index.html: the page shell
 - style.css: the design
-- app.js: the site logic (you should rarely need to touch this)
-- courses.json: all course content. This is the only file you edit to add or change lessons.
+- app.js: the site logic 
+- courses.json: all course content. 
 
-## Put it online with GitHub Pages
-
-1. Create a new repository and upload these files to the top level.
-2. In the repo, go to Settings, then Pages.
-3. Under "Build and deployment", choose "Deploy from a branch", pick the main branch and the / (root) folder, then save.
-4. After a minute the site is live at https://YOUR-USERNAME.github.io/REPO-NAME/
-
-Opening index.html by double-clicking will not load the courses, because browsers block file loading from disk. To test locally, run `python3 -m http.server` in this folder and visit http://localhost:8000
 
 ## Add a course
 
@@ -56,15 +48,6 @@ Every lesson has an id, a type and a title. The types are:
 
 A written answer passes when it has enough words and enough keywords. A passing answer marks the lesson complete. The answer itself is never stored in the learner’s browser.
 
-## Emailing written answers
-
-At the top of courses.json there is a settings block:
-
-```json
-"settings": { "email": "arts.sidebyside@gmail.com", "formKey": "your-formsubmit-key" }
-```
-
-When a learner passes a write lesson, their answer (plus an optional first name and an optional email address for replies) is sent to your inbox through FormSubmit, and the page tells them Side by Side teachers will review it and give feedback, a free form-to-email service. GitHub Pages cannot send email by itself, so this is how it works without a server.
 
 One-time setup:
 
@@ -106,8 +89,6 @@ Written answers can come from young learners. The page reminds learners not to s
   ]
 }
 ```
-
-Watch the commas: every item in a list needs one between it, and the last item has none. If the site shows no courses after an edit, paste courses.json into a JSON checker such as jsonlint.com to find the typo.
 
 ## Notes
 
