@@ -845,10 +845,174 @@
       ]
     },
     {
+      "id": "instruments",
+      "title": "Choose Your Instrument",
+      "desc": "Meet 15 orchestra instruments and the piano, with a video and a quick guide to each, then think about which one fits you.",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "inst_choose",
+          "type": "text",
+          "title": "How to choose an instrument",
+          "url": "",
+          "body": "## Every instrument has its own voice\n\nChoosing an instrument is personal. There is no best one, only the one that is right for you. In this course you will meet 16 instruments, 15 from the orchestra plus the piano. Each lesson has a video and a short guide with quick facts, pieces to listen for, and things to think about.\n\nYour program will tell you which instruments are available to borrow or rent, so use this course to learn what is out there and to find your favorites.\n\n## Things to think about\n\n- The sound: Which instruments make you stop and listen? Do you love high, bright sounds or deep, warm ones?\n- How it feels: Could you hold it comfortably? Some instruments are small and light, and some are large.\n- How the sound is made: You can bow a string, blow across an edge, buzz your lips, blow through a reed, or strike something.\n- The role: Some instruments often play the melody, and others support the group from underneath. Both are important.\n- The details: Some instruments need extra care, like reeds that need replacing or valves that need oiling.\n\n## How to use this course\n\nWatch each video, read the quick facts, and keep a short list of the instruments you liked best. At the end there is a guide to help you decide, and a chance to write to the Side by Side teachers about your favorites.\n\nYou can also talk to a teacher about trying an instrument in person. Many instruments feel very different once you hold them."
+        },
+        {
+          "id": "inst_violin",
+          "type": "video",
+          "title": "Meet the violin",
+          "url": "https://www.youtube.com/watch?v=Mv3wYoj1WoQ",
+          "body": "Boson Mo introduces the violin in the Houston Symphony’s Meet the Instruments series.\n\n## Quick facts\n\n- Family: strings\n- How the sound is made: draw a bow across the strings, or pluck them (pizzicato)\n- Strings: four, tuned G, D, A and E\n- Clef: treble clef\n- Sizes: made in small fractional sizes, so young players can start on an instrument that fits\n- Where you will find it: orchestras, string quartets, folk and fiddle music, and pop\n\n## Good to know\n\nThe violin is the highest member of the string family and often plays the melody. An orchestra has more violins than any other instrument, split into first violins and second violins.\n\nIt has no frets or keys to mark the notes, so violinists train their ears to find each pitch.\n\n## Listen for it\n\nVivaldi’s The Four Seasons, Mendelssohn’s Violin Concerto and Bruch’s Violin Concerto No. 1.\n\n## You might enjoy it if\n\nYou love singing melodies, enjoy listening closely, and are happy to practice finding the notes by ear."
+        },
+        {
+          "id": "inst_viola",
+          "type": "video",
+          "title": "Meet the viola",
+          "url": "https://www.youtube.com/watch?v=PAWYKM0f7Qo",
+          "body": "Sheldon Person introduces the viola in the Houston Symphony’s Meet the Instruments series.\n\n## Quick facts\n\n- Family: strings\n- How the sound is made: bow or pluck, just like the violin\n- Strings: four, tuned C, G, D and A (a fifth lower than the violin)\n- Clef: alto clef, and sometimes treble clef\n- Size: slightly longer than a violin, with a deeper, warmer sound. Violas are sized in inches.\n- Where you will find it: orchestras, string quartets and chamber groups\n\n## Good to know\n\nThe viola often plays the inner harmony, the notes that fill in the sound between the high violins and the low cellos. Many composers love its dark, rich color. Because fewer people play viola, good violists are always in demand.\n\n## Listen for it\n\nBach’s Brandenburg Concerto No. 6, which has no violins, Mozart’s Sinfonia Concertante for violin and viola, and Berlioz’s Harold in Italy.\n\n## You might enjoy it if\n\nYou like a warm, mellow sound, enjoy being part of the harmony, and don’t mind learning to read a different clef."
+        },
+        {
+          "id": "inst_cello",
+          "type": "video",
+          "title": "Meet the cello",
+          "url": "https://www.youtube.com/watch?v=lbNHP117b_E",
+          "body": "Maki Kubota introduces the cello in the Houston Symphony’s Meet the Instruments series.\n\n## Quick facts\n\n- Family: strings\n- How the sound is made: bow or pluck\n- Strings: four, tuned C, G, D and A (an octave below the viola)\n- Clef: mostly bass clef, with tenor and treble clef for high passages\n- How you play it: sitting down, with the cello resting on a spike called the endpin\n- Where you will find it: orchestras, string quartets, solo recitals, and many pop and film recordings\n\n## Good to know\n\nThe cello’s range is close to the human voice, and many people describe its sound as warm and singing. It plays both the melody and the bass line, so cellists get to do both jobs. It comes in smaller sizes for children.\n\n## Listen for it\n\nBach’s Cello Suite No. 1, Saint-Saëns’s The Swan and Dvořák’s Cello Concerto.\n\n## You might enjoy it if\n\nYou love deep, singing sounds and want to play both lovely melodies and strong bass lines."
+        },
+        {
+          "id": "inst_bass",
+          "type": "video",
+          "title": "Meet the double bass",
+          "url": "https://www.youtube.com/watch?v=grkLfDtjpTU",
+          "body": "Ben Levy introduces the double bass.\n\n## Quick facts\n\n- Family: strings\n- How the sound is made: bow or pluck\n- Strings: four, tuned E, A, D and G (in fourths, not fifths)\n- Clef: bass clef. The bass sounds an octave lower than the notes written.\n- How you play it: standing or sitting on a tall stool\n- Where you will find it: orchestras, jazz bands, bluegrass, rock and folk groups\n\n## Good to know\n\nThe double bass is the biggest and lowest of the bowed strings. It provides the foundation of the group, and the rest of the orchestra builds on its notes. Students begin on smaller sizes.\n\n## Listen for it\n\nThe Elephant from Saint-Saëns’s Carnival of the Animals, and any jazz trio, where the bass walks the groove underneath everyone else.\n\n## You might enjoy it if\n\nYou like holding the group together, feeling deep vibrations, and playing in many styles, from orchestra to jazz."
+        },
+        {
+          "id": "inst_harp",
+          "type": "video",
+          "title": "Meet the harp",
+          "url": "https://www.youtube.com/watch?v=vYbcvCEnsgg",
+          "body": "Megan Conley introduces the harp in the Houston Symphony’s Meet the Instruments series.\n\n## Quick facts\n\n- Family: strings\n- How the sound is made: pluck the strings with the fingers of both hands\n- Size: a concert harp is about as tall as a person and has 47 strings\n- Pedals: seven pedals change the pitch of the strings, so the harp can play sharps and flats\n- Helpful detail: the C strings are colored red and the F strings are dark, so players can find their place\n- Where you will find it: orchestras, solo and chamber music, and film scores\n\n## Good to know\n\nThe harp is known for its shimmering glissandos, which are quick sweeps up or down the strings. Most orchestras have one harpist, who plays on and off throughout a concert. Harps are large and expensive, so ask your program what is available.\n\n## Listen for it\n\nThe harp opening of Tchaikovsky’s Waltz of the Flowers, and Debussy’s Danses sacrée et profane.\n\n## You might enjoy it if\n\nYou love bright, ringing sounds, enjoy playing with both hands and don’t mind learning a pedal system."
+        },
+        {
+          "id": "inst_flute",
+          "type": "video",
+          "title": "Meet the flute",
+          "url": "https://www.youtube.com/watch?v=uz7PCYBKxGA",
+          "body": "Nicole Hom shows the parts of the flute, its instrument family, and how it produces sound.\n\n## Quick facts\n\n- Family: woodwinds (even though it is usually made of metal)\n- How the sound is made: blow across the edge of a hole in the head joint. There is no reed.\n- Clef: treble clef\n- How you hold it: sideways, to the right\n- Related instrument: the piccolo, a smaller flute that sounds an octave higher\n- Where you will find it: orchestras, concert bands, marching bands and jazz groups\n\n## Good to know\n\nThe flute is the highest standard woodwind and often plays the melody. Beginners usually have a few days when it is hard to make a clear sound, and then it clicks. Steady, relaxed breathing makes a big difference. Students sometimes begin on a flute with a curved head joint that is easier to hold.\n\n## Listen for it\n\nDebussy’s Prelude to the Afternoon of a Faun, Bach’s Badinerie and the little bird in Prokofiev’s Peter and the Wolf.\n\n## You might enjoy it if\n\nYou like bright, light sounds, enjoy playing fast, flowing music, and want an instrument that is easy to carry."
+        },
+        {
+          "id": "inst_oboe",
+          "type": "video",
+          "title": "Meet the oboe",
+          "url": "https://www.youtube.com/watch?v=wz51vqVHbQQ",
+          "body": "Colin Gatwood introduces the oboe in the Houston Symphony’s Meet the Instruments series.\n\n## Quick facts\n\n- Family: woodwinds\n- How the sound is made: blow through a double reed, two thin pieces of cane tied together\n- Clef: treble clef\n- Special job: the orchestra tunes to the oboe’s A before a concert\n- Related instrument: the English horn, a larger cousin of the oboe\n- Where you will find it: orchestras, concert bands and chamber groups\n\n## Good to know\n\nThe oboe has a clear, penetrating sound that can be sweet or sad. Reeds are delicate, and oboists often shape their own with a knife. It can take more patience at the start than other woodwinds, but the sound is distinctive and the player is important in the group.\n\n## Listen for it\n\nThe duck in Prokofiev’s Peter and the Wolf, the haunting solo in Tchaikovsky’s Swan Lake, and Mozart’s Oboe Concerto.\n\n## You might enjoy it if\n\nYou are patient, enjoy detailed work, and love a solo voice that cuts through the orchestra."
+        },
+        {
+          "id": "inst_clarinet",
+          "type": "video",
+          "title": "Meet the clarinet",
+          "url": "https://www.youtube.com/watch?v=aUe1EGpFako",
+          "body": "San Diego Symphony clarinetist Terri Tunnicliff shows how the clarinet is put together and what it is made from.\n\n## Quick facts\n\n- Family: woodwinds\n- How the sound is made: blow through a single reed attached to the mouthpiece\n- Clef: treble clef\n- Common type: the B-flat clarinet. Its written C sounds like a B-flat, so it is a transposing instrument.\n- Related instrument: the bass clarinet, which plays much lower\n- Where you will find it: orchestras, concert bands, marching bands, jazz and klezmer groups\n\n## Good to know\n\nThe clarinet has a very wide range, from deep, dark low notes to bright high ones. Beginners often start on it because the finger system is clear, and you can make a sound quickly. Reeds wear out and need replacing, so keep spares.\n\n## Listen for it\n\nMozart’s Clarinet Concerto, the swooping opening of Gershwin’s Rhapsody in Blue, and the cat in Prokofiev’s Peter and the Wolf.\n\n## You might enjoy it if\n\nYou like a warm, flexible sound, want a popular instrument that fits into many kinds of bands, and enjoy playing both melodies and lively solos."
+        },
+        {
+          "id": "inst_bassoon",
+          "type": "video",
+          "title": "Meet the bassoon",
+          "url": "https://www.youtube.com/watch?v=qheLxak2vdw",
+          "body": "Elise Wagner introduces the bassoon in the Houston Symphony’s Meet the Instruments series.\n\n## Quick facts\n\n- Family: woodwinds\n- How the sound is made: blow through a double reed attached to a curved metal tube called a bocal\n- Clef: bass clef, and tenor clef for high notes\n- Size: about eight feet of tubing folded in half\n- Where you will find it: orchestras, concert bands and wind quintets\n\n## Good to know\n\nThe bassoon is the bass voice of the woodwinds. It can sound smooth and warm, funny and bouncy, or surprisingly high and strained. It is large, so younger students may begin on a smaller bassoon or another woodwind. Fewer people play it, so bassoonists are always welcome.\n\n## Listen for it\n\nThe grandfather in Prokofiev’s Peter and the Wolf, Dukas’s The Sorcerer’s Apprentice, and the high, eerie opening solo of Stravinsky’s The Rite of Spring.\n\n## You might enjoy it if\n\nYou like low, woody sounds, enjoy standing out in a small section, and have a sense of humor."
+        },
+        {
+          "id": "inst_trumpet",
+          "type": "video",
+          "title": "Meet the trumpet",
+          "url": "https://www.youtube.com/watch?v=LBcmLzdMYD0",
+          "body": "Ray Nowak introduces the trumpet, the next instrument in the brass family.\n\n## Quick facts\n\n- Family: brass\n- How the sound is made: buzz your lips into a cup-shaped mouthpiece\n- Valves: three piston valves change the length of the tubing and the pitch\n- Clef: treble clef\n- Common type: the B-flat trumpet\n- Where you will find it: orchestras, concert and marching bands, jazz bands and mariachi groups\n\n## Good to know\n\nThe trumpet is the highest brass instrument, with a bright, brilliant sound. It is small and easy to carry, but it takes strong lip muscles and good breath control, so young players build up their endurance a little at a time.\n\n## Listen for it\n\nThe solo trumpet at the opening of Mussorgsky’s Pictures at an Exhibition (orchestrated by Ravel), Haydn’s Trumpet Concerto and any big band recording of Louis Armstrong.\n\n## You might enjoy it if\n\nYou love bold, exciting sounds, enjoy playing fanfares, and like the idea of playing in jazz, mariachi and orchestras."
+        },
+        {
+          "id": "inst_horn",
+          "type": "video",
+          "title": "Meet the French horn",
+          "url": "https://www.youtube.com/watch?v=YXJOdn1p41I",
+          "body": "A look at the French horn, the next member of the brass family, from the warm sounds of its range to the question of why it is called French.\n\n## Quick facts\n\n- Family: brass\n- How the sound is made: buzz your lips into a small, funnel-shaped mouthpiece\n- Tubing: a single horn in F has about 12 feet of tubing, coiled into a circle\n- How you play it: the right hand goes inside the bell to help with tone and tuning\n- Clef: treble clef, and sometimes bass clef\n- Where you will find it: orchestras, concert bands and brass quintets\n\n## Good to know\n\nMany musicians simply call it the horn. It has a warm, mellow sound that blends well with both brass and woodwinds. The notes on the horn are close together, so players need a good ear to land on the right pitch.\n\n## Listen for it\n\nThe wolf in Prokofiev’s Peter and the Wolf, which uses three horns, Mozart’s Horn Concertos and Richard Strauss’s Horn Concerto No. 1.\n\n## You might enjoy it if\n\nYou like a mellow, heroic sound, have a good ear, and enjoy challenges."
+        },
+        {
+          "id": "inst_trombone",
+          "type": "video",
+          "title": "Meet the trombone",
+          "url": "https://www.youtube.com/watch?v=d8MpCvhLELA",
+          "body": "North Carolina Symphony Principal Trombone John Ilika shows how to play the trombone, why he loves it, and why a buzz is so important.\n\n## Quick facts\n\n- Family: brass\n- How the sound is made: buzz your lips into a mouthpiece, like the trumpet\n- Special feature: a slide instead of valves. Moving it out lengthens the tube and makes the pitch lower.\n- Positions: seven main slide positions\n- Clef: mostly bass clef, with tenor clef for higher parts\n- Where you will find it: orchestras, concert and marching bands, jazz bands and ska groups\n\n## Good to know\n\nThe trombone can play smooth, singing lines and loud, powerful chords. Because there are no valves, players have to hear the pitch before they play it, which builds a great ear.\n\n## Listen for it\n\nThe famous solo in Ravel’s Boléro, Rimsky-Korsakov’s Trombone Concerto and jazz big bands.\n\n## You might enjoy it if\n\nYou like a big, smooth sound, enjoy ear training, and think a slide sounds like fun."
+        },
+        {
+          "id": "inst_tuba",
+          "type": "video",
+          "title": "Meet the tuba",
+          "url": "https://www.youtube.com/watch?v=lszzk4_e_VU",
+          "body": "Dave Kirk introduces the tuba in the Houston Symphony’s Meet the Instruments series.\n\n## Quick facts\n\n- Family: brass\n- How the sound is made: buzz your lips into a large, cup-shaped mouthpiece\n- Size: the largest and lowest brass instrument, with about 18 feet of tubing in a common concert tuba\n- Valves: four to six, depending on the model\n- Clef: bass clef\n- Where you will find it: orchestras, concert bands, marching bands, brass bands and brass quintets\n\n## Good to know\n\nThe tuba supplies the bass line of the brass section and lets everyone else build on top of it. It uses a lot of air, but relaxed, steady breathing matters more than power. Many students begin on a smaller instrument, such as a euphonium or baritone horn, and move up to tuba later.\n\n## Listen for it\n\nThe solo called Bydło in Mussorgsky’s Pictures at an Exhibition (orchestrated by Ravel), and Vaughan Williams’s Tuba Concerto.\n\n## You might enjoy it if\n\nYou love deep sounds, like supporting the group, and enjoy a big instrument."
+        },
+        {
+          "id": "inst_percussion",
+          "type": "video",
+          "title": "Meet the percussion family",
+          "url": "https://www.youtube.com/watch?v=DNYbavChkNo",
+          "body": "Matthew McKay introduces the percussion instruments of the orchestra for a symphony youth concert.\n\n## Quick facts\n\n- Family: percussion\n- How the sound is made: strike, shake or scrape the instrument\n- Unpitched instruments: snare drum, bass drum, cymbals, triangle, tambourine\n- Pitched instruments: timpani, xylophone, marimba, vibraphone, glockenspiel and chimes\n- Where you will find it: orchestras, concert and marching bands, jazz groups and world music ensembles\n\n## Good to know\n\nPercussionists often play many different instruments in one piece, sometimes changing in a few seconds. They count more rests than almost anyone else, so counting skills are crucial. Many percussionists also learn piano, because mallet instruments use the same notes.\n\n## Listen for it\n\nThe steady snare drum that runs through Ravel’s Boléro, and the bass drum in Copland’s Fanfare for the Common Man.\n\n## You might enjoy it if\n\nYou love rhythm, enjoy trying many instruments, and are good at keeping a steady beat."
+        },
+        {
+          "id": "inst_timpani",
+          "type": "video",
+          "title": "Meet the timpani",
+          "url": "https://www.youtube.com/watch?v=mtonhrskgPc",
+          "body": "Leonardo Soto introduces the timpani in the Houston Symphony’s Meet the Instruments series.\n\n## Quick facts\n\n- Family: percussion\n- How the sound is made: hit the drumhead with felt mallets\n- Pitch: unlike most drums, timpani are tuned to exact notes. A pedal changes the pitch by tightening or loosening the head.\n- Number: a set usually has four drums of different sizes\n- Where you will find it: orchestras and concert bands\n\n## Good to know\n\nTimpani are also called kettle drums. The timpanist listens carefully to tune each drum, even while the orchestra is playing. Timpani add thunder, drama and rhythmic drive to a piece.\n\n## Listen for it\n\nThe rumbling at the beginning of Richard Strauss’s Also sprach Zarathustra, and the timpani solos in the second movement of Beethoven’s Symphony No. 9.\n\n## You might enjoy it if\n\nYou like both rhythm and pitch, have a good ear, and love adding drama."
+        },
+        {
+          "id": "inst_piano",
+          "type": "video",
+          "title": "Meet the piano",
+          "url": "https://www.youtube.com/watch?v=pVpaMvmny4M",
+          "body": "Jessica Choe introduces the piano in a children’s program that includes short pieces.\n\n## Quick facts\n\n- Family: keyboard. Its strings are struck by felt hammers, so it is also related to both the strings and the percussion.\n- How the sound is made: pressing a key moves a hammer that strikes the strings inside\n- Keys: 88, with 52 white keys and 36 black keys\n- Pedals: a grand piano usually has three. The right pedal sustains the sound.\n- Clef: both. Piano music is written on two staves, treble clef for the higher notes and bass clef for the lower ones.\n- Where you will find it: solo recitals, accompanying singers and instruments, jazz, pop, chamber music and orchestras, especially in concertos\n\n## Good to know\n\nThe piano has the widest range of any common instrument, and one player can play melody and harmony at the same time. It was invented in Italy around 1700, and its full name, pianoforte, means soft-loud, because it could play both. The keys also make half steps and whole steps easy to see, so it is a great instrument for understanding music theory.\n\nYou do not need to own a grand piano. Upright pianos and digital keyboards work well, and digital ones can be used with headphones. The piano does not travel, so your lessons usually take place wherever one is.\n\n## Listen for it\n\nBeethoven’s Moonlight Sonata, Debussy’s Clair de Lune and Rachmaninoff’s Piano Concerto No. 2.\n\n## You might enjoy it if\n\nYou like playing more than one line at once, enjoy seeing how music fits together, and want an instrument that helps with every other instrument."
+        },
+        {
+          "id": "inst_guide",
+          "type": "text",
+          "title": "Which instrument is right for you?",
+          "url": "",
+          "body": "## Start with the sound\n\n- Do you love high, bright sounds? Look at the violin, flute, trumpet and oboe.\n- Do you prefer warm, middle sounds? Try the viola, clarinet and French horn.\n- Do you love deep, strong sounds? The cello, double bass, bassoon, trombone and tuba are for you.\n- Is rhythm your thing? Look at the percussion family and the timpani.\n- Are you drawn to shimmering sounds? Try the harp.\n- Do you want to play melody and harmony together? Look at the piano.\n\n## Think about how you like to play\n\n- Bowing a string: violin, viola, cello and double bass. You train your ear because there are no frets.\n- Blowing across an edge: the flute.\n- Blowing through a reed: oboe, clarinet and bassoon. You take care of reeds.\n- Buzzing your lips: trumpet, French horn, trombone and tuba.\n- Striking and shaking: percussion and timpani.\n- Plucking with both hands: the harp.\n- Pressing keys that move hammers: the piano.\n\n## Practical questions\n\n- Is the instrument available to borrow or rent in your program?\n- Can you carry it, or does it need a case with wheels or a special bag?\n- Are you comfortable with the care it needs, such as reeds, valve oil or rosin?\n- Does it fit your size now? Many strings come in smaller sizes, and some brass and woodwinds have smaller versions.\n\n## Choosing well\n\n- Listen again to the instruments you liked best and watch their videos twice.\n- Ask a teacher or an older student to let you try one, such as buzzing on a mouthpiece or plucking a string.\n- Remember that there is no wrong choice. You can learn new instruments later, and many musicians play more than one."
+        },
+        {
+          "id": "inst_write",
+          "type": "write",
+          "title": "Write: my instrument choices",
+          "url": "",
+          "body": "Which two or three instruments from this course interest you most? Tell us what you liked about their sound or how they are played, and what you would still like to know.",
+          "minWords": 25,
+          "keywords": [
+            "violin",
+            "viola",
+            "cello",
+            "bass",
+            "harp",
+            "flute",
+            "oboe",
+            "clarinet",
+            "bassoon",
+            "trumpet",
+            "horn",
+            "trombone",
+            "tuba",
+            "percussion",
+            "timpani",
+            "drum",
+            "piano",
+            "keyboard"
+          ],
+          "need": 2,
+          "hint": "Name at least two instruments from this course and say what you like about them."
+        }
+      ]
+    },
+    {
       "id": "compose",
       "title": "Composition",
       "desc": "How composers put music together: neighbor tones, chords and cadences.",
-      "order": 4,
+      "order": 5,
       "lessons": [
         {
           "id": "intro",
@@ -1015,7 +1179,7 @@
       "id": "history",
       "title": "Music History I: Baroque to Romantic",
       "desc": "From Bach and Handel to Mozart, Beethoven, Tchaikovsky and Rachmaninoff.",
-      "order": 5,
+      "order": 6,
       "lessons": [
         {
           "id": "timeline",
@@ -1206,7 +1370,7 @@
       "id": "history2",
       "title": "Music History II: Modern Music and Voices You May Not Know",
       "desc": "Impressionism, film music, folk influences, and composers who were left out of the history books.",
-      "order": 6,
+      "order": 7,
       "lessons": [
         {
           "id": "modern",
@@ -1468,7 +1632,7 @@
       "id": "ensemble",
       "title": "Playing in an Ensemble",
       "desc": "Listening, balance and teamwork, plus an introduction to conducting.",
-      "order": 7,
+      "order": 8,
       "lessons": [
         {
           "id": "together",
@@ -1744,7 +1908,7 @@
       "id": "perform",
       "title": "Musicality and Performing",
       "desc": "Playing with feeling, handling nerves and getting ready to perform for others.",
-      "order": 8,
+      "order": 9,
       "lessons": [
         {
           "id": "musical",
@@ -1981,7 +2145,7 @@
       "id": "culture",
       "title": "Music and Culture",
       "desc": "How music reflects the people, traditions and cultures that create it.",
-      "order": 9,
+      "order": 10,
       "lessons": [
         {
           "id": "whyculture",

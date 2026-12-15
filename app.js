@@ -44,7 +44,7 @@ function quizV(c,l,i){
 const mailTo=()=>settings.formKey||settings.email||"",mailOn=l=>!!mailTo()&&l.email!==false;
 function writeV(c,l,i){
   const s=wr[l.id]||{},r=s.res,ok=done[l.id]!=null,min=l.minWords??10;
-  const priv=`<p class="small mut">Please do not share your last name, address, phone number or other private information. ${mailOn(l)?"Your answer is only emailed to the Side by Side teachers for review and feedback if you enter your email.":"Your answer is checked on this device and is not saved."}</p>`;
+  const priv=`<p class="small mut">Please do not share your last name, address, phone number or other private information. ${mailOn(l)?"When you finish, your answer is emailed to the Side by Side teachers, who will review it and give feedback.":"Your answer is checked on this device and is not saved."}</p>`;
   let res="";
   if(r&&r.pass){
     const body=encodeURIComponent(`Student: ${who||"(no name given)"}\nEmail: ${whoEm||"(none)"}\nCourse: ${c.title}\nLesson: ${l.title}\n\n${(s.text||"").slice(0,1500)}`),sub=encodeURIComponent(`Side by Side answer: ${c.title} / ${l.title}`);
@@ -101,8 +101,8 @@ A.submit=d=>{
   else if(kws.length&&hits<need)why=l.hint||"Try adding more ideas from this lesson.";
   if(why){wr[l.id]={text,res:{pass:false,why}};render();return}
   mark(l.id,100);
-  const st={text,res:{pass:true,mail:mailOn(l)&&whoEm?"sending":"off"}};wr[l.id]=st;render();
-  if(mailOn(l)&&whoEm)sendAnswer(c,l,text,hits).then(ok=>{st.res.mail=ok?"ok":"fail";if(wr[l.id]===st)render()});
+  const st={text,res:{pass:true,mail:mailOn(l)?"sending":"off"}};wr[l.id]=st;render();
+  if(mailOn(l))sendAnswer(c,l,text,hits).then(ok=>{st.res.mail=ok?"ok":"fail";if(wr[l.id]===st)render()});
 };
 A.retry=d=>{delete quiz[d.l];render()};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b&&A[b.dataset.a])A[b.dataset.a](b.dataset)});
