@@ -2366,6 +2366,294 @@
           "hint": "Name two traditions and compare their instruments, rhythms or reasons for making music."
         }
       ]
+    },
+    {
+      "id": "lead1",
+      "title": "Music Leadership: Leading Your Section",
+      "desc": "What good music leaders do, how to run a short rehearsal, and how to give feedback that helps.",
+      "lessons": [
+        {
+          "id": "lead_what",
+          "type": "text",
+          "title": "What makes a good music leader?",
+          "url": "",
+          "body": "## Leaders serve the group\n\nA music leader is anyone who helps others play better: a section leader, a principal player, a concertmaster, a student conductor or an older friend who shows you a fingering. Good leaders are not the loudest or the bossiest. They make the whole group stronger.\n\n## Four habits of good leaders\n\n- Prepare: know your part before you lead others\n- Listen: hear what the group needs, not just yourself\n- Be kind: people learn faster when they feel safe\n- Set the example: your attitude spreads through the group\n\n## Think about it\n\nWho has helped you most in music? What did they do?"
+        },
+        {
+          "id": "lead_example",
+          "type": "text",
+          "title": "Leading by example",
+          "url": "",
+          "body": "## Show, don’t just tell\n\nBefore you ask anything of others, make sure you do it yourself.\n\n- Arrive early with your instrument ready and a pencil\n- Mark your music and count your rests\n- Watch the conductor and listen across the group\n- Stay positive when something is hard\n- Thank people who help\n\n## A small test\n\nImagine the youngest player in your section watching you for a whole rehearsal. What would they learn from you?"
+        },
+        {
+          "id": "lead_sectional",
+          "type": "text",
+          "title": "Running a short sectional",
+          "url": "",
+          "body": "## A sectional is a small rehearsal for one part of the group\n\nA plan keeps everyone focused. Here is a simple 30-minute plan:\n\n- Warm up together (5 minutes)\n- Tune and check pitch (5 minutes)\n- Work on the hardest spots, slowly (10 minutes)\n- Put the pieces together (5 minutes)\n- End with something that went well (5 minutes)\n\n## Tips\n\n- Pick one problem at a time and say it clearly: Let’s fix the rhythm in bar 12\n- Slow it down, then speed it up\n- Ask questions before giving answers: What do you hear?\n- Mark decisions in everyone’s music so they last until next time"
+        },
+        {
+          "id": "lead_feedback",
+          "type": "text",
+          "title": "Giving feedback that helps",
+          "url": "",
+          "body": "## Be specific and kind\n\nFeedback helps when it is clear and friendly. Try this pattern:\n\n- I noticed: say exactly what you heard (The notes in bar 8 were a little rushed)\n- I liked: name something that worked (The ending was together)\n- Try this: offer one thing to try (Let’s count out loud and play it again)\n\n## Avoid\n\n- Saying only good or bad without a reason\n- Fixing five things at once\n- Correcting someone in front of the whole group if a quiet word would work\n\n## Receiving feedback\n\nWhen someone gives you feedback, say thank you, try it, and ask a question if you are unsure. Good leaders are good learners."
+        },
+        {
+          "id": "lead_quiz1",
+          "type": "quiz",
+          "title": "Leadership check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "A good music leader mostly...",
+              "o": [
+                "Serves the group and helps others play better",
+                "Tells everyone what to do"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Before leading others, you should...",
+              "o": [
+                "Know your own part well",
+                "Skip your own practice"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Which is a good sectional plan?",
+              "o": [
+                "Warm up, tune, fix hard spots slowly, put together, end positively",
+                "Play the whole piece once and leave"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Helpful feedback is...",
+              "o": [
+                "Specific and kind",
+                "Vague and loud"
+              ],
+              "a": 0
+            },
+            {
+              "q": "When you receive feedback you should...",
+              "o": [
+                "Try it and say thank you",
+                "Ignore it"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "lead_card",
+          "type": "craft",
+          "title": "Hands-on: make a rehearsal plan card",
+          "url": "",
+          "body": "## What you need\n\n- An index card or paper, a pencil and markers\n- A timer (a phone or kitchen timer)\n\n## Steps\n\n- Draw five boxes on your card: Warm up, Tune, Hard spots, Put together, Celebrate.\n- Write how many minutes each box gets.\n- Choose one short piece or passage and plan what you will do in each box.\n- Lead a friend, a sibling or a stuffed animal through your plan. Use the timer.\n- When you finish, write one thing that worked and one thing you would change.\n\n## What to notice\n\nA small plan makes it easier to lead with confidence."
+        },
+        {
+          "id": "lead_write1",
+          "type": "write",
+          "title": "Write: a leader who helped me",
+          "url": "",
+          "body": "Describe a time a leader helped you play better. What did they do, and what will you copy when you lead?",
+          "minWords": 25,
+          "keywords": [
+            "listen",
+            "patient",
+            "kind",
+            "example",
+            "encourag",
+            "feedback",
+            "help",
+            "explain",
+            "prepared",
+            "respect"
+          ],
+          "need": 3,
+          "hint": "Say what the leader did and what you will do the same way."
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": "lead2",
+      "title": "Music Leadership: Teaching and Mentoring",
+      "desc": "How to plan a short lesson, explain ideas clearly, and teach younger or newer musicians.",
+      "lessons": [
+        {
+          "id": "teach_why",
+          "type": "text",
+          "title": "Why teach?",
+          "url": "",
+          "body": "## You learn twice\n\nTeaching someone else makes you understand the music better, because you have to explain it. It also gives younger players someone to look up to. In many youth music programs around the world, older students teach younger ones, and everyone grows.\n\n## What a good teacher needs\n\n- Patience, because everyone learns at a different speed\n- Curiosity about how the student thinks\n- Encouragement, so mistakes feel safe\n- A plan, so time is used well"
+        },
+        {
+          "id": "teach_plan",
+          "type": "text",
+          "title": "Planning a short lesson",
+          "url": "",
+          "body": "## Five parts of a 20-minute lesson\n\n- Goal: choose one small thing to learn (for example, holding the bow or counting four beats)\n- Warm up: something easy and fun\n- New idea: show it, explain it and try it together\n- Practice: the student tries it alone while you help\n- Review: say what went well and what to practice at home\n\n## Keep it small\n\nOne new idea per lesson is enough. If the student succeeds quickly, add a tiny challenge instead of a new topic."
+        },
+        {
+          "id": "teach_explain",
+          "type": "text",
+          "title": "Explaining clearly",
+          "url": "",
+          "body": "## Show first, then tell\n\n- Demonstrate slowly, then ask the student to copy you\n- Use short sentences and simple words\n- Use pictures, gestures and comparisons (like a bow arm that swings like a swing)\n- Ask the student to teach it back to you. If they can explain it, they understand it.\n\n## When a student struggles\n\n- Slow down and break the task into smaller steps\n- Try a different way to explain it\n- Praise effort, not just results: I saw you keep trying\n- Remember how it felt when you first learned this"
+        },
+        {
+          "id": "teach_ages",
+          "type": "text",
+          "title": "Teaching different ages",
+          "url": "",
+          "body": "## Meet people where they are\n\n- Younger children learn best with short activities, games, songs and movement. Switch tasks every few minutes.\n- Older students like choices, real goals and being treated with respect. Ask what music they want to play.\n- Beginners of any age need patience and many small successes.\n\n## Ideas to try\n\n- Echo games: you clap or play a short pattern and they copy it\n- Name that note or rhythm\n- Let them be the teacher for one minute"
+        },
+        {
+          "id": "teach_kit",
+          "type": "craft",
+          "title": "Hands-on: build a teaching toolkit",
+          "url": "",
+          "body": "## What you need\n\n- Index cards or paper, markers\n- A small box or envelope\n- Stickers (optional)\n\n## Steps\n\n- Make 8 activity cards. Ideas: echo clapping, name that note, rhythm cards, find the half step, follow the leader, silent counting, make up a tune, thumbs-up check.\n- Write a simple instruction on each card.\n- Add a card that says Praise! with three kinds of encouragement you like to use.\n- Try three activities with a friend.\n- Keep the box ready for your next lesson.\n\n## What to notice\n\nA toolkit helps when you run out of ideas."
+        },
+        {
+          "id": "teach_write",
+          "type": "write",
+          "title": "Write: plan a 10-minute lesson",
+          "url": "",
+          "body": "Plan a 10-minute lesson for a beginner. What skill will you teach, and how will you show it, practice it and check that they understand?",
+          "minWords": 30,
+          "keywords": [
+            "warm",
+            "goal",
+            "show",
+            "practice",
+            "play",
+            "explain",
+            "repeat",
+            "praise",
+            "game",
+            "slow",
+            "review"
+          ],
+          "need": 3,
+          "hint": "Describe your goal, how you will show it and how the student will practice."
+        }
+      ],
+      "order": 12
+    },
+    {
+      "id": "lead3",
+      "title": "Music Leadership: Leading Music Projects",
+      "desc": "How to start a music project, build a team, plan an event and include everyone.",
+      "lessons": [
+        {
+          "id": "proj_idea",
+          "type": "text",
+          "title": "Start with a need",
+          "url": "",
+          "body": "## Good projects solve a problem\n\nGreat student-led music projects begin by noticing something. Maybe there are students who cannot afford lessons, a school without a concert, or a neighborhood with no place to play. Ask:\n\n- Who would this help?\n- What do they need?\n- What can I and my friends do about it?\n\n## Make it small first\n\nStart with something you can finish, like a one-hour open mic or a weekly practice group. Learn from it, then grow."
+        },
+        {
+          "id": "proj_team",
+          "type": "text",
+          "title": "Building a team",
+          "url": "",
+          "body": "## Share the work\n\nYou cannot do everything alone. Invite people with different strengths and give everyone a role.\n\n- Organizer: keeps the plan and the calendar\n- Communicator: writes messages and posters\n- Teaching lead: plans the music\n- Money keeper: tracks costs and donations\n\n## Meetings\n\n- Share an agenda before you meet\n- Give everyone a turn to speak\n- Write down decisions and who will do what\n- Thank people and share the credit"
+        },
+        {
+          "id": "proj_plan",
+          "type": "text",
+          "title": "Planning an event",
+          "url": "",
+          "body": "## Work backwards from the date\n\n- Goal: why are we doing this, and who is it for?\n- Date, time and place\n- Jobs: who does what, and by when?\n- Budget: what will it cost, and who will pay?\n- Promotion: how will people hear about it?\n- Backup plan: what if the weather, the equipment or the performer changes?\n\n## Day-of checklist\n\nArrive early, set up, test equipment, welcome guests, start on time, thank everyone and clean up together."
+        },
+        {
+          "id": "proj_include",
+          "type": "text",
+          "title": "Welcoming everyone",
+          "url": "",
+          "body": "## Inclusion is a leadership skill\n\n- Make invitations clear and friendly, and ask people directly\n- Choose places and times that more people can reach\n- Welcome newcomers and pair them with a buddy\n- Ask what people need to take part\n- Protect privacy: do not post photos or names of young people without their permission\n\n## Say thank you\n\nA thank-you note to helpers, families and donors shows respect and helps people want to join again."
+        },
+        {
+          "id": "proj_quiz",
+          "type": "quiz",
+          "title": "Projects check",
+          "url": "",
+          "body": "",
+          "qs": [
+            {
+              "q": "Good music projects begin by...",
+              "o": [
+                "Noticing a need",
+                "Buying equipment"
+              ],
+              "a": 0
+            },
+            {
+              "q": "Why should a team share roles?",
+              "o": [
+                "No one can do everything alone",
+                "So one person has all the power"
+              ],
+              "a": 0
+            },
+            {
+              "q": "A good way to plan an event is to...",
+              "o": [
+                "Work backwards from the date",
+                "Wait until the last minute"
+              ],
+              "a": 0
+            },
+            {
+              "q": "To make everyone welcome you can...",
+              "o": [
+                "Ask people directly and pair newcomers with a buddy",
+                "Only invite your close friends"
+              ],
+              "a": 0
+            }
+          ]
+        },
+        {
+          "id": "proj_poster",
+          "type": "craft",
+          "title": "Hands-on: poster and checklist",
+          "url": "",
+          "body": "## What you need\n\n- Large paper, markers and a pencil\n\n## Steps\n\n- Imagine a small music event, like an open mic or a practice party.\n- Draw a poster with the name, the date, the place, the time and one fun picture.\n- On the back, write a checklist of ten jobs and who will do them.\n- Add a backup plan in case something changes.\n- Show your poster to a friend and ask what is clear and what is missing.\n\n## What to notice\n\nA clear poster and checklist make it easy for others to help."
+        },
+        {
+          "id": "proj_write",
+          "type": "write",
+          "title": "Write: the project I would start",
+          "url": "",
+          "body": "Imagine a music project you would like to start. Who is it for, what is the first step, and who could help you?",
+          "minWords": 30,
+          "keywords": [
+            "team",
+            "help",
+            "plan",
+            "first",
+            "step",
+            "community",
+            "students",
+            "event",
+            "goal",
+            "teach",
+            "concert",
+            "lesson"
+          ],
+          "need": 3,
+          "hint": "Say who the project is for, what you would do first and who could help."
+        }
+      ],
+      "order": 13
     }
   ]
 }

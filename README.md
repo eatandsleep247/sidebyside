@@ -1,14 +1,24 @@
 # Side by Side
 
-Simple Self Paced Lesson Template
+A playful, self-paced lesson site: a homepage with course stickers, a mascot and tappable piano keys, and a lesson page with a progress trail. Everything runs in the browser from plain files.
+
+Self-paced music lessons from Side by Side Arts. A plain static site: no build step, no framework.
 
 ## Files
 
-- index.html: the page shell
-- style.css: the design
-- app.js: the site logic 
-- courses.json: all course content. 
+- index.html: the page shell, including the background shapes and floating notes
+- style.css: the design (colors are variables at the top, fonts are Bowlby One and Nunito)
+- app.js: the site logic (you should rarely need to touch this)
+- courses.json: all course content. This is the only file you edit to add or change lessons.
 
+## Put it online with GitHub Pages
+
+1. Create a new repository and upload these files to the top level.
+2. In the repo, go to Settings, then Pages.
+3. Under "Build and deployment", choose "Deploy from a branch", pick the main branch and the / (root) folder, then save.
+4. After a minute the site is live at https://YOUR-USERNAME.github.io/REPO-NAME/
+
+Opening index.html by double-clicking will not load the courses, because browsers block file loading from disk. To test locally, run `python3 -m http.server` in this folder and visit http://localhost:8000
 
 ## Add a course
 
@@ -29,7 +39,7 @@ Text lesson: add "body". Formatting: a blank line starts a new paragraph, "## " 
 
 Video lesson: add "url" with a YouTube link, a Vimeo link, or an .mp4 link. You can also commit an mp4 into the repo and use its relative path, such as "videos/clap-along.mp4" (GitHub limits single files to 100 MB). "body" is optional notes shown under the video.
 
-Quiz lesson: add "qs", a list of questions. Each has "q" (the question), "o" (the answer choices) and "a" (the position of the correct choice, counting from 0). Learners need 70% to pass.
+Quiz lesson: add "qs", a list of questions. Each has "q" (the question), "o" (the answer choices) and "a" (the position of the correct choice, counting from 0). Learners answer each question until they get it right, so they can retry as often as they like.
 
 ## Lesson types
 
@@ -37,7 +47,7 @@ Every lesson has an id, a type and a title. The types are:
 
 - text: reading. Add "body".
 - video: add "url" (YouTube, Vimeo or an .mp4) and optional "body" notes.
-- quiz: add "qs" (see above). Learners need 70% to pass.
+- quiz: add "qs" (see above). Learners answer each question until they get it right, so they can retry as often as they like.
 - craft: a hands-on activity. Add "body" with headings like ## What you need and ## Steps. The learner taps "I did it!" to mark it complete.
 - write: a written answer. "body" is the question. Extra fields:
   - "minWords": the fewest words allowed (default 10)
@@ -48,7 +58,16 @@ Every lesson has an id, a type and a title. The types are:
 
 A written answer passes when it has enough words and enough keywords. A passing answer marks the lesson complete. The answer itself is never stored in the learner’s browser.
 
-##Email setup for written answers
+## Emailing written answers
+
+At the top of courses.json there is a settings block:
+
+```json
+"settings": { "email": "arts.sidebyside@gmail.com", "formKey": "your-formsubmit-key" }
+```
+
+When a learner passes a write lesson, their answer (plus an optional first name and an optional email address for replies) is sent to your inbox through FormSubmit, and the page tells them Side by Side teachers will review it and give feedback, a free form-to-email service. GitHub Pages cannot send email by itself, so this is how it works without a server.
+
 One-time setup:
 
 1. Put the site online.
@@ -68,6 +87,10 @@ FormSubmit’s free service has no guaranteed delivery, so check your spam folde
 
 Learners can type an optional email address under their name. It is sent along with the answer, and because FormSubmit treats a field called email as the reply address, you can reply straight from your inbox. The name and email stay filled in for the learner’s other write lessons until they close or reload the page. They are not saved on the device.
 
+## Privacy
+
+Written answers can come from young learners. The page reminds learners not to share last names, addresses or phone numbers. Before using email, make sure it fits your program’s rules for student data and parent permission, and consider mentioning in your program materials that answers are emailed through a third-party service.
+
 ## Sample course
 
 ```json
@@ -85,6 +108,8 @@ Learners can type an optional email address under their name. It is sent along w
   ]
 }
 ```
+
+Watch the commas: every item in a list needs one between it, and the last item has none. If the site shows no courses after an edit, paste courses.json into a JSON checker such as jsonlint.com to find the typo.
 
 ## Notes
 
